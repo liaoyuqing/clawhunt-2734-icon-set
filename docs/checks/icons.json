@@ -1,0 +1,17 @@
+{
+  "ac1": {
+    "manifest_rows": 64,
+    "svg_on_disk": 64,
+    "manifest_distinct_objects": 32,
+    "symdiff_empty": true
+  },
+  "ac2": {
+    "viewbox_ok": 64,
+    "currentcolor_ok": 64,
+    "hardcoded_color": 0
+  },
+  "files": 64,
+  "bytes_total": 37016,
+  "errors": [],
+  "passed": true
+}

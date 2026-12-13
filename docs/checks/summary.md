@@ -1,0 +1,10 @@
+# 校验结果
+
+由 python tools/run_checks.py 生成，逐项日志见同目录 *.log。
+
+| 检查 | 覆盖 | 结果 | 末行摘要 |
+| --- | --- | --- | --- |
+| check_icons | AC1, AC2 | PASS | check_icons: 0 error(s) |
+| check_geometry | spec conformance | PASS | check_geometry: 0 error(s) across 64 files |
+| check_overview | AC4 | PASS | check_overview: 0 error(s) |
+| check_figma | AC3 | PASS | check_figma: 0 error(s) |

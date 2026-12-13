@@ -1,0 +1,25 @@
+--- 16 px: sheet 207x219, 64 icons
+    blank icons      : none
+    ink out of grid  : none
+    ink out of band  : none
+    min ink ratio    : 0.0531   max ink ratio: 0.4985
+    min clear gap    : 10 px  (ic-delete-fill -> ic-import-fill)
+    png vs re-render : identical
+--- 20 px: sheet 253x265, 64 icons
+    blank icons      : none
+    ink out of grid  : none
+    ink out of band  : none
+    min ink ratio    : 0.0500   max ink ratio: 0.4987
+    min clear gap    : 12 px  (ic-user-group-line -> ic-delete-line)
+    png vs re-render : identical
+--- 24 px: sheet 299x311, 64 icons
+    blank icons      : none
+    ink out of grid  : none
+    ink out of band  : none
+    min ink ratio    : 0.0479   max ink ratio: 0.4852
+    min clear gap    : 15 px  (ic-edit-fill -> ic-upload-fill)
+    png vs re-render : identical
+
+check_overview: 0 error(s)
+
+[check_overview] exit code 0

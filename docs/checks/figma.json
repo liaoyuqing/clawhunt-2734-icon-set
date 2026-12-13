@@ -1,0 +1,15 @@
+{
+  "component_sets": 32,
+  "expected_sets": 32,
+  "variants_per_set": [
+    2
+  ],
+  "variant_names": [
+    "fill",
+    "line"
+  ],
+  "components": 64,
+  "plugin_matches_svg": true,
+  "errors": [],
+  "passed": true
+}

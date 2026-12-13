@@ -1,0 +1,14 @@
+{
+  "name": "clawhunt-2734-icon-set",
+  "id": "clawhunt-2734-icon-set-builder",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": [
+    "figma"
+  ],
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ]
+  }
+}

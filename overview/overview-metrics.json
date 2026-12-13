@@ -1,0 +1,3544 @@
+{
+  "sizes": [
+    {
+      "size": 16,
+      "gap": 9,
+      "cell": 25,
+      "width": 207,
+      "height": 219,
+      "icons": 64,
+      "cells": [
+        {
+          "name": "ic-home-line",
+          "source": "icons/ic-home-line.svg",
+          "style": "line",
+          "object": "home",
+          "col": 0,
+          "row": 0,
+          "x": 8,
+          "y": 20,
+          "ink_ratio": 0.240962,
+          "bbox": [
+            1,
+            1,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-home-fill",
+          "source": "icons/ic-home-fill.svg",
+          "style": "fill",
+          "object": "home",
+          "col": 1,
+          "row": 0,
+          "x": 33,
+          "y": 20,
+          "ink_ratio": 0.471875,
+          "bbox": [
+            1,
+            1,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-dashboard-line",
+          "source": "icons/ic-dashboard-line.svg",
+          "style": "line",
+          "object": "dashboard",
+          "col": 2,
+          "row": 0,
+          "x": 58,
+          "y": 20,
+          "ink_ratio": 0.399418,
+          "bbox": [
+            1,
+            1,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-dashboard-fill",
+          "source": "icons/ic-dashboard-fill.svg",
+          "style": "fill",
+          "object": "dashboard",
+          "col": 3,
+          "row": 0,
+          "x": 83,
+          "y": 20,
+          "ink_ratio": 0.386979,
+          "bbox": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-menu-line",
+          "source": "icons/ic-menu-line.svg",
+          "style": "line",
+          "object": "menu",
+          "col": 4,
+          "row": 0,
+          "x": 108,
+          "y": 20,
+          "ink_ratio": 0.219853,
+          "bbox": [
+            1,
+            3,
+            14,
+            12
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-menu-fill",
+          "source": "icons/ic-menu-fill.svg",
+          "style": "fill",
+          "object": "menu",
+          "col": 5,
+          "row": 0,
+          "x": 133,
+          "y": 20,
+          "ink_ratio": 0.34185,
+          "bbox": [
+            1,
+            3,
+            14,
+            12
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-search-line",
+          "source": "icons/ic-search-line.svg",
+          "style": "line",
+          "object": "search",
+          "col": 6,
+          "row": 0,
+          "x": 158,
+          "y": 20,
+          "ink_ratio": 0.17716,
+          "bbox": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-search-fill",
+          "source": "icons/ic-search-fill.svg",
+          "style": "fill",
+          "object": "search",
+          "col": 7,
+          "row": 0,
+          "x": 183,
+          "y": 20,
+          "ink_ratio": 0.25939,
+          "bbox": [
+            1,
+            1,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-filter-line",
+          "source": "icons/ic-filter-line.svg",
+          "style": "line",
+          "object": "filter",
+          "col": 0,
+          "row": 1,
+          "x": 8,
+          "y": 45,
+          "ink_ratio": 0.186688,
+          "bbox": [
+            1,
+            3,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-filter-fill",
+          "source": "icons/ic-filter-fill.svg",
+          "style": "fill",
+          "object": "filter",
+          "col": 1,
+          "row": 1,
+          "x": 33,
+          "y": 45,
+          "ink_ratio": 0.231801,
+          "bbox": [
+            1,
+            3,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-sort-line",
+          "source": "icons/ic-sort-line.svg",
+          "style": "line",
+          "object": "sort",
+          "col": 2,
+          "row": 1,
+          "x": 58,
+          "y": 45,
+          "ink_ratio": 0.19133,
+          "bbox": [
+            2,
+            2,
+            13,
+            13
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-sort-fill",
+          "source": "icons/ic-sort-fill.svg",
+          "style": "fill",
+          "object": "sort",
+          "col": 3,
+          "row": 1,
+          "x": 83,
+          "y": 45,
+          "ink_ratio": 0.286121,
+          "bbox": [
+            1,
+            1,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-settings-line",
+          "source": "icons/ic-settings-line.svg",
+          "style": "line",
+          "object": "settings",
+          "col": 4,
+          "row": 1,
+          "x": 108,
+          "y": 45,
+          "ink_ratio": 0.247702,
+          "bbox": [
+            2,
+            2,
+            13,
+            13
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-settings-fill",
+          "source": "icons/ic-settings-fill.svg",
+          "style": "fill",
+          "object": "settings",
+          "col": 5,
+          "row": 1,
+          "x": 133,
+          "y": 45,
+          "ink_ratio": 0.363664,
+          "bbox": [
+            1,
+            1,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-notification-line",
+          "source": "icons/ic-notification-line.svg",
+          "style": "line",
+          "object": "notification",
+          "col": 6,
+          "row": 1,
+          "x": 158,
+          "y": 45,
+          "ink_ratio": 0.225368,
+          "bbox": [
+            1,
+            1,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-notification-fill",
+          "source": "icons/ic-notification-fill.svg",
+          "style": "fill",
+          "object": "notification",
+          "col": 7,
+          "row": 1,
+          "x": 183,
+          "y": 45,
+          "ink_ratio": 0.404442,
+          "bbox": [
+            1,
+            2,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-user-line",
+          "source": "icons/ic-user-line.svg",
+          "style": "line",
+          "object": "user",
+          "col": 0,
+          "row": 2,
+          "x": 8,
+          "y": 70,
+          "ink_ratio": 0.191575,
+          "bbox": [
+            2,
+            1,
+            13,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-user-fill",
+          "source": "icons/ic-user-fill.svg",
+          "style": "fill",
+          "object": "user",
+          "col": 1,
+          "row": 2,
+          "x": 33,
+          "y": 70,
+          "ink_ratio": 0.295067,
+          "bbox": [
+            2,
+            2,
+            13,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-user-group-line",
+          "source": "icons/ic-user-group-line.svg",
+          "style": "line",
+          "object": "user-group",
+          "col": 2,
+          "row": 2,
+          "x": 58,
+          "y": 70,
+          "ink_ratio": 0.246369,
+          "bbox": [
+            1,
+            2,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-user-group-fill",
+          "source": "icons/ic-user-group-fill.svg",
+          "style": "fill",
+          "object": "user-group",
+          "col": 3,
+          "row": 2,
+          "x": 83,
+          "y": 70,
+          "ink_ratio": 0.362071,
+          "bbox": [
+            1,
+            1,
+            15,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-logout-line",
+          "source": "icons/ic-logout-line.svg",
+          "style": "line",
+          "object": "logout",
+          "col": 4,
+          "row": 2,
+          "x": 108,
+          "y": 70,
+          "ink_ratio": 0.187929,
+          "bbox": [
+            2,
+            1,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-logout-fill",
+          "source": "icons/ic-logout-fill.svg",
+          "style": "fill",
+          "object": "logout",
+          "col": 5,
+          "row": 2,
+          "x": 133,
+          "y": 70,
+          "ink_ratio": 0.252328,
+          "bbox": [
+            1,
+            1,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-add-line",
+          "source": "icons/ic-add-line.svg",
+          "style": "line",
+          "object": "add",
+          "col": 6,
+          "row": 2,
+          "x": 158,
+          "y": 70,
+          "ink_ratio": 0.332721,
+          "bbox": [
+            1,
+            1,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-add-fill",
+          "source": "icons/ic-add-fill.svg",
+          "style": "fill",
+          "object": "add",
+          "col": 7,
+          "row": 2,
+          "x": 183,
+          "y": 70,
+          "ink_ratio": 0.290074,
+          "bbox": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-edit-line",
+          "source": "icons/ic-edit-line.svg",
+          "style": "line",
+          "object": "edit",
+          "col": 0,
+          "row": 3,
+          "x": 8,
+          "y": 95,
+          "ink_ratio": 0.179688,
+          "bbox": [
+            1,
+            1,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-edit-fill",
+          "source": "icons/ic-edit-fill.svg",
+          "style": "fill",
+          "object": "edit",
+          "col": 1,
+          "row": 3,
+          "x": 33,
+          "y": 95,
+          "ink_ratio": 0.224479,
+          "bbox": [
+            1,
+            1,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-delete-line",
+          "source": "icons/ic-delete-line.svg",
+          "style": "line",
+          "object": "delete",
+          "col": 2,
+          "row": 3,
+          "x": 58,
+          "y": 95,
+          "ink_ratio": 0.302053,
+          "bbox": [
+            1,
+            0,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-delete-fill",
+          "source": "icons/ic-delete-fill.svg",
+          "style": "fill",
+          "object": "delete",
+          "col": 3,
+          "row": 3,
+          "x": 83,
+          "y": 95,
+          "ink_ratio": 0.34617,
+          "bbox": [
+            1,
+            2,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-copy-line",
+          "source": "icons/ic-copy-line.svg",
+          "style": "line",
+          "object": "copy",
+          "col": 4,
+          "row": 3,
+          "x": 108,
+          "y": 95,
+          "ink_ratio": 0.285524,
+          "bbox": [
+            1,
+            1,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-copy-fill",
+          "source": "icons/ic-copy-fill.svg",
+          "style": "fill",
+          "object": "copy",
+          "col": 5,
+          "row": 3,
+          "x": 133,
+          "y": 95,
+          "ink_ratio": 0.249403,
+          "bbox": [
+            2,
+            2,
+            13,
+            13
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-download-line",
+          "source": "icons/ic-download-line.svg",
+          "style": "line",
+          "object": "download",
+          "col": 6,
+          "row": 3,
+          "x": 158,
+          "y": 95,
+          "ink_ratio": 0.189951,
+          "bbox": [
+            2,
+            1,
+            13,
+            13
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-download-fill",
+          "source": "icons/ic-download-fill.svg",
+          "style": "fill",
+          "object": "download",
+          "col": 7,
+          "row": 3,
+          "x": 183,
+          "y": 95,
+          "ink_ratio": 0.276838,
+          "bbox": [
+            1,
+            1,
+            14,
+            13
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-upload-line",
+          "source": "icons/ic-upload-line.svg",
+          "style": "line",
+          "object": "upload",
+          "col": 0,
+          "row": 4,
+          "x": 8,
+          "y": 120,
+          "ink_ratio": 0.189951,
+          "bbox": [
+            2,
+            1,
+            13,
+            13
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-upload-fill",
+          "source": "icons/ic-upload-fill.svg",
+          "style": "fill",
+          "object": "upload",
+          "col": 1,
+          "row": 4,
+          "x": 33,
+          "y": 120,
+          "ink_ratio": 0.280239,
+          "bbox": [
+            1,
+            1,
+            14,
+            13
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-import-line",
+          "source": "icons/ic-import-line.svg",
+          "style": "line",
+          "object": "import",
+          "col": 2,
+          "row": 4,
+          "x": 58,
+          "y": 120,
+          "ink_ratio": 0.185631,
+          "bbox": [
+            2,
+            1,
+            13,
+            13
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-import-fill",
+          "source": "icons/ic-import-fill.svg",
+          "style": "fill",
+          "object": "import",
+          "col": 3,
+          "row": 4,
+          "x": 83,
+          "y": 120,
+          "ink_ratio": 0.288572,
+          "bbox": [
+            1,
+            0,
+            14,
+            13
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-export-line",
+          "source": "icons/ic-export-line.svg",
+          "style": "line",
+          "object": "export",
+          "col": 4,
+          "row": 4,
+          "x": 108,
+          "y": 120,
+          "ink_ratio": 0.192494,
+          "bbox": [
+            2,
+            1,
+            13,
+            13
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-export-fill",
+          "source": "icons/ic-export-fill.svg",
+          "style": "fill",
+          "object": "export",
+          "col": 5,
+          "row": 4,
+          "x": 133,
+          "y": 120,
+          "ink_ratio": 0.291575,
+          "bbox": [
+            1,
+            0,
+            14,
+            13
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-refresh-line",
+          "source": "icons/ic-refresh-line.svg",
+          "style": "line",
+          "object": "refresh",
+          "col": 6,
+          "row": 4,
+          "x": 158,
+          "y": 120,
+          "ink_ratio": 0.202328,
+          "bbox": [
+            2,
+            0,
+            14,
+            13
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-refresh-fill",
+          "source": "icons/ic-refresh-fill.svg",
+          "style": "fill",
+          "object": "refresh",
+          "col": 7,
+          "row": 4,
+          "x": 183,
+          "y": 120,
+          "ink_ratio": 0.288787,
+          "bbox": [
+            1,
+            0,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-more-horizontal-line",
+          "source": "icons/ic-more-horizontal-line.svg",
+          "style": "line",
+          "object": "more-horizontal",
+          "col": 0,
+          "row": 5,
+          "x": 8,
+          "y": 145,
+          "ink_ratio": 0.053064,
+          "bbox": [
+            2,
+            6,
+            13,
+            9
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-more-horizontal-fill",
+          "source": "icons/ic-more-horizontal-fill.svg",
+          "style": "fill",
+          "object": "more-horizontal",
+          "col": 1,
+          "row": 5,
+          "x": 33,
+          "y": 145,
+          "ink_ratio": 0.063542,
+          "bbox": [
+            2,
+            6,
+            13,
+            9
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-more-vertical-line",
+          "source": "icons/ic-more-vertical-line.svg",
+          "style": "line",
+          "object": "more-vertical",
+          "col": 2,
+          "row": 5,
+          "x": 58,
+          "y": 145,
+          "ink_ratio": 0.053064,
+          "bbox": [
+            6,
+            2,
+            9,
+            13
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-more-vertical-fill",
+          "source": "icons/ic-more-vertical-fill.svg",
+          "style": "fill",
+          "object": "more-vertical",
+          "col": 3,
+          "row": 5,
+          "x": 83,
+          "y": 145,
+          "ink_ratio": 0.063542,
+          "bbox": [
+            6,
+            2,
+            9,
+            13
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-close-line",
+          "source": "icons/ic-close-line.svg",
+          "style": "line",
+          "object": "close",
+          "col": 4,
+          "row": 5,
+          "x": 108,
+          "y": 145,
+          "ink_ratio": 0.115441,
+          "bbox": [
+            3,
+            3,
+            12,
+            12
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-close-fill",
+          "source": "icons/ic-close-fill.svg",
+          "style": "fill",
+          "object": "close",
+          "col": 5,
+          "row": 5,
+          "x": 133,
+          "y": 145,
+          "ink_ratio": 0.218811,
+          "bbox": [
+            2,
+            2,
+            13,
+            13
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-check-line",
+          "source": "icons/ic-check-line.svg",
+          "style": "line",
+          "object": "check",
+          "col": 6,
+          "row": 5,
+          "x": 158,
+          "y": 145,
+          "ink_ratio": 0.093873,
+          "bbox": [
+            1,
+            3,
+            14,
+            12
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-check-fill",
+          "source": "icons/ic-check-fill.svg",
+          "style": "fill",
+          "object": "check",
+          "col": 7,
+          "row": 5,
+          "x": 183,
+          "y": 145,
+          "ink_ratio": 0.140456,
+          "bbox": [
+            1,
+            2,
+            14,
+            12
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-warning-line",
+          "source": "icons/ic-warning-line.svg",
+          "style": "line",
+          "object": "warning",
+          "col": 0,
+          "row": 6,
+          "x": 8,
+          "y": 170,
+          "ink_ratio": 0.259988,
+          "bbox": [
+            1,
+            1,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-warning-fill",
+          "source": "icons/ic-warning-fill.svg",
+          "style": "fill",
+          "object": "warning",
+          "col": 1,
+          "row": 6,
+          "x": 33,
+          "y": 170,
+          "ink_ratio": 0.351593,
+          "bbox": [
+            0,
+            1,
+            15,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-info-line",
+          "source": "icons/ic-info-line.svg",
+          "style": "line",
+          "object": "info",
+          "col": 2,
+          "row": 6,
+          "x": 58,
+          "y": 170,
+          "ink_ratio": 0.23845,
+          "bbox": [
+            1,
+            1,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-info-fill",
+          "source": "icons/ic-info-fill.svg",
+          "style": "fill",
+          "object": "info",
+          "col": 3,
+          "row": 6,
+          "x": 83,
+          "y": 170,
+          "ink_ratio": 0.415135,
+          "bbox": [
+            2,
+            2,
+            13,
+            13
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-help-line",
+          "source": "icons/ic-help-line.svg",
+          "style": "line",
+          "object": "help",
+          "col": 4,
+          "row": 6,
+          "x": 108,
+          "y": 170,
+          "ink_ratio": 0.272963,
+          "bbox": [
+            1,
+            1,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-help-fill",
+          "source": "icons/ic-help-fill.svg",
+          "style": "fill",
+          "object": "help",
+          "col": 5,
+          "row": 6,
+          "x": 133,
+          "y": 170,
+          "ink_ratio": 0.37117,
+          "bbox": [
+            2,
+            2,
+            13,
+            13
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-link-line",
+          "source": "icons/ic-link-line.svg",
+          "style": "line",
+          "object": "link",
+          "col": 6,
+          "row": 6,
+          "x": 158,
+          "y": 170,
+          "ink_ratio": 0.159314,
+          "bbox": [
+            1,
+            4,
+            14,
+            11
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-link-fill",
+          "source": "icons/ic-link-fill.svg",
+          "style": "fill",
+          "object": "link",
+          "col": 7,
+          "row": 6,
+          "x": 183,
+          "y": 170,
+          "ink_ratio": 0.268566,
+          "bbox": [
+            1,
+            4,
+            14,
+            11
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-external-link-line",
+          "source": "icons/ic-external-link-line.svg",
+          "style": "line",
+          "object": "external-link",
+          "col": 0,
+          "row": 7,
+          "x": 8,
+          "y": 195,
+          "ink_ratio": 0.252237,
+          "bbox": [
+            2,
+            1,
+            14,
+            13
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-external-link-fill",
+          "source": "icons/ic-external-link-fill.svg",
+          "style": "fill",
+          "object": "external-link",
+          "col": 1,
+          "row": 7,
+          "x": 33,
+          "y": 195,
+          "ink_ratio": 0.304856,
+          "bbox": [
+            2,
+            1,
+            14,
+            12
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-calendar-line",
+          "source": "icons/ic-calendar-line.svg",
+          "style": "line",
+          "object": "calendar",
+          "col": 2,
+          "row": 7,
+          "x": 58,
+          "y": 195,
+          "ink_ratio": 0.329565,
+          "bbox": [
+            1,
+            1,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-calendar-fill",
+          "source": "icons/ic-calendar-fill.svg",
+          "style": "fill",
+          "object": "calendar",
+          "col": 3,
+          "row": 7,
+          "x": 83,
+          "y": 195,
+          "ink_ratio": 0.498499,
+          "bbox": [
+            2,
+            0,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-clock-line",
+          "source": "icons/ic-clock-line.svg",
+          "style": "line",
+          "object": "clock",
+          "col": 4,
+          "row": 7,
+          "x": 108,
+          "y": 195,
+          "ink_ratio": 0.246752,
+          "bbox": [
+            1,
+            1,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-clock-fill",
+          "source": "icons/ic-clock-fill.svg",
+          "style": "fill",
+          "object": "clock",
+          "col": 5,
+          "row": 7,
+          "x": 133,
+          "y": 195,
+          "ink_ratio": 0.335769,
+          "bbox": [
+            1,
+            1,
+            14,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-lock-line",
+          "source": "icons/ic-lock-line.svg",
+          "style": "line",
+          "object": "lock",
+          "col": 6,
+          "row": 7,
+          "x": 158,
+          "y": 195,
+          "ink_ratio": 0.234926,
+          "bbox": [
+            2,
+            3,
+            13,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-lock-fill",
+          "source": "icons/ic-lock-fill.svg",
+          "style": "fill",
+          "object": "lock",
+          "col": 7,
+          "row": 7,
+          "x": 183,
+          "y": 195,
+          "ink_ratio": 0.364859,
+          "bbox": [
+            2,
+            2,
+            13,
+            14
+          ],
+          "out_of_grid": false
+        }
+      ],
+      "min_gap_px": 10,
+      "min_gap_pair": {
+        "a": "ic-user-group-line",
+        "b": "ic-delete-line",
+        "px": 10
+      },
+      "edge_overflow": [],
+      "blank_cells": [],
+      "ink_ratio_min": 0.053064,
+      "ink_ratio_max": 0.498499
+    },
+    {
+      "size": 20,
+      "gap": 11,
+      "cell": 31,
+      "width": 253,
+      "height": 265,
+      "icons": 64,
+      "cells": [
+        {
+          "name": "ic-home-line",
+          "source": "icons/ic-home-line.svg",
+          "style": "line",
+          "object": "home",
+          "col": 0,
+          "row": 0,
+          "x": 8,
+          "y": 20,
+          "ink_ratio": 0.23751,
+          "bbox": [
+            1,
+            2,
+            18,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-home-fill",
+          "source": "icons/ic-home-fill.svg",
+          "style": "fill",
+          "object": "home",
+          "col": 1,
+          "row": 0,
+          "x": 39,
+          "y": 20,
+          "ink_ratio": 0.457127,
+          "bbox": [
+            1,
+            2,
+            18,
+            18
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-dashboard-line",
+          "source": "icons/ic-dashboard-line.svg",
+          "style": "line",
+          "object": "dashboard",
+          "col": 2,
+          "row": 0,
+          "x": 70,
+          "y": 20,
+          "ink_ratio": 0.368216,
+          "bbox": [
+            1,
+            1,
+            18,
+            18
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-dashboard-fill",
+          "source": "icons/ic-dashboard-fill.svg",
+          "style": "fill",
+          "object": "dashboard",
+          "col": 3,
+          "row": 0,
+          "x": 101,
+          "y": 20,
+          "ink_ratio": 0.380441,
+          "bbox": [
+            2,
+            2,
+            17,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-menu-line",
+          "source": "icons/ic-menu-line.svg",
+          "style": "line",
+          "object": "menu",
+          "col": 4,
+          "row": 0,
+          "x": 132,
+          "y": 20,
+          "ink_ratio": 0.194549,
+          "bbox": [
+            2,
+            4,
+            17,
+            15
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-menu-fill",
+          "source": "icons/ic-menu-fill.svg",
+          "style": "fill",
+          "object": "menu",
+          "col": 5,
+          "row": 0,
+          "x": 163,
+          "y": 20,
+          "ink_ratio": 0.339098,
+          "bbox": [
+            1,
+            3,
+            18,
+            16
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-search-line",
+          "source": "icons/ic-search-line.svg",
+          "style": "line",
+          "object": "search",
+          "col": 6,
+          "row": 0,
+          "x": 194,
+          "y": 20,
+          "ink_ratio": 0.168245,
+          "bbox": [
+            3,
+            3,
+            18,
+            18
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-search-fill",
+          "source": "icons/ic-search-fill.svg",
+          "style": "fill",
+          "object": "search",
+          "col": 7,
+          "row": 0,
+          "x": 225,
+          "y": 20,
+          "ink_ratio": 0.252529,
+          "bbox": [
+            2,
+            2,
+            18,
+            18
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-filter-line",
+          "source": "icons/ic-filter-line.svg",
+          "style": "line",
+          "object": "filter",
+          "col": 0,
+          "row": 1,
+          "x": 8,
+          "y": 51,
+          "ink_ratio": 0.179902,
+          "bbox": [
+            2,
+            3,
+            17,
+            18
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-filter-fill",
+          "source": "icons/ic-filter-fill.svg",
+          "style": "fill",
+          "object": "filter",
+          "col": 1,
+          "row": 1,
+          "x": 39,
+          "y": 51,
+          "ink_ratio": 0.226922,
+          "bbox": [
+            2,
+            3,
+            17,
+            18
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-sort-line",
+          "source": "icons/ic-sort-line.svg",
+          "style": "line",
+          "object": "sort",
+          "col": 2,
+          "row": 1,
+          "x": 70,
+          "y": 51,
+          "ink_ratio": 0.184922,
+          "bbox": [
+            2,
+            3,
+            17,
+            16
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-sort-fill",
+          "source": "icons/ic-sort-fill.svg",
+          "style": "fill",
+          "object": "sort",
+          "col": 3,
+          "row": 1,
+          "x": 101,
+          "y": 51,
+          "ink_ratio": 0.287333,
+          "bbox": [
+            1,
+            2,
+            18,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-settings-line",
+          "source": "icons/ic-settings-line.svg",
+          "style": "line",
+          "object": "settings",
+          "col": 4,
+          "row": 1,
+          "x": 132,
+          "y": 51,
+          "ink_ratio": 0.235863,
+          "bbox": [
+            2,
+            2,
+            17,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-settings-fill",
+          "source": "icons/ic-settings-fill.svg",
+          "style": "fill",
+          "object": "settings",
+          "col": 5,
+          "row": 1,
+          "x": 163,
+          "y": 51,
+          "ink_ratio": 0.366804,
+          "bbox": [
+            1,
+            1,
+            18,
+            18
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-notification-line",
+          "source": "icons/ic-notification-line.svg",
+          "style": "line",
+          "object": "notification",
+          "col": 6,
+          "row": 1,
+          "x": 194,
+          "y": 51,
+          "ink_ratio": 0.21202,
+          "bbox": [
+            2,
+            1,
+            17,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-notification-fill",
+          "source": "icons/ic-notification-fill.svg",
+          "style": "fill",
+          "object": "notification",
+          "col": 7,
+          "row": 1,
+          "x": 225,
+          "y": 51,
+          "ink_ratio": 0.398922,
+          "bbox": [
+            2,
+            3,
+            17,
+            18
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-user-line",
+          "source": "icons/ic-user-line.svg",
+          "style": "line",
+          "object": "user",
+          "col": 0,
+          "row": 2,
+          "x": 8,
+          "y": 82,
+          "ink_ratio": 0.185118,
+          "bbox": [
+            3,
+            2,
+            16,
+            18
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-user-fill",
+          "source": "icons/ic-user-fill.svg",
+          "style": "fill",
+          "object": "user",
+          "col": 1,
+          "row": 2,
+          "x": 39,
+          "y": 82,
+          "ink_ratio": 0.284902,
+          "bbox": [
+            3,
+            2,
+            16,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-user-group-line",
+          "source": "icons/ic-user-group-line.svg",
+          "style": "line",
+          "object": "user-group",
+          "col": 2,
+          "row": 2,
+          "x": 70,
+          "y": 82,
+          "ink_ratio": 0.237049,
+          "bbox": [
+            2,
+            2,
+            18,
+            18
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-user-group-fill",
+          "source": "icons/ic-user-group-fill.svg",
+          "style": "fill",
+          "object": "user-group",
+          "col": 3,
+          "row": 2,
+          "x": 101,
+          "y": 82,
+          "ink_ratio": 0.353274,
+          "bbox": [
+            2,
+            1,
+            18,
+            18
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-logout-line",
+          "source": "icons/ic-logout-line.svg",
+          "style": "line",
+          "object": "logout",
+          "col": 4,
+          "row": 2,
+          "x": 132,
+          "y": 82,
+          "ink_ratio": 0.177294,
+          "bbox": [
+            2,
+            2,
+            17,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-logout-fill",
+          "source": "icons/ic-logout-fill.svg",
+          "style": "fill",
+          "object": "logout",
+          "col": 5,
+          "row": 2,
+          "x": 163,
+          "y": 82,
+          "ink_ratio": 0.249373,
+          "bbox": [
+            2,
+            2,
+            17,
+            18
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-add-line",
+          "source": "icons/ic-add-line.svg",
+          "style": "line",
+          "object": "add",
+          "col": 6,
+          "row": 2,
+          "x": 194,
+          "y": 82,
+          "ink_ratio": 0.275216,
+          "bbox": [
+            1,
+            1,
+            18,
+            18
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-add-fill",
+          "source": "icons/ic-add-fill.svg",
+          "style": "fill",
+          "object": "add",
+          "col": 7,
+          "row": 2,
+          "x": 225,
+          "y": 82,
+          "ink_ratio": 0.28251,
+          "bbox": [
+            2,
+            2,
+            17,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-edit-line",
+          "source": "icons/ic-edit-line.svg",
+          "style": "line",
+          "object": "edit",
+          "col": 0,
+          "row": 3,
+          "x": 8,
+          "y": 113,
+          "ink_ratio": 0.179382,
+          "bbox": [
+            1,
+            2,
+            17,
+            18
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-edit-fill",
+          "source": "icons/ic-edit-fill.svg",
+          "style": "fill",
+          "object": "edit",
+          "col": 1,
+          "row": 3,
+          "x": 39,
+          "y": 113,
+          "ink_ratio": 0.219686,
+          "bbox": [
+            1,
+            2,
+            17,
+            18
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-delete-line",
+          "source": "icons/ic-delete-line.svg",
+          "style": "line",
+          "object": "delete",
+          "col": 2,
+          "row": 3,
+          "x": 70,
+          "y": 113,
+          "ink_ratio": 0.28302,
+          "bbox": [
+            2,
+            0,
+            17,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-delete-fill",
+          "source": "icons/ic-delete-fill.svg",
+          "style": "fill",
+          "object": "delete",
+          "col": 3,
+          "row": 3,
+          "x": 101,
+          "y": 113,
+          "ink_ratio": 0.333765,
+          "bbox": [
+            2,
+            3,
+            17,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-copy-line",
+          "source": "icons/ic-copy-line.svg",
+          "style": "line",
+          "object": "copy",
+          "col": 4,
+          "row": 3,
+          "x": 132,
+          "y": 113,
+          "ink_ratio": 0.264294,
+          "bbox": [
+            2,
+            2,
+            17,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-copy-fill",
+          "source": "icons/ic-copy-fill.svg",
+          "style": "fill",
+          "object": "copy",
+          "col": 5,
+          "row": 3,
+          "x": 163,
+          "y": 113,
+          "ink_ratio": 0.233804,
+          "bbox": [
+            2,
+            2,
+            17,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-download-line",
+          "source": "icons/ic-download-line.svg",
+          "style": "line",
+          "object": "download",
+          "col": 6,
+          "row": 3,
+          "x": 194,
+          "y": 113,
+          "ink_ratio": 0.177824,
+          "bbox": [
+            2,
+            1,
+            17,
+            16
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-download-fill",
+          "source": "icons/ic-download-fill.svg",
+          "style": "fill",
+          "object": "download",
+          "col": 7,
+          "row": 3,
+          "x": 225,
+          "y": 113,
+          "ink_ratio": 0.27551,
+          "bbox": [
+            2,
+            1,
+            17,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-upload-line",
+          "source": "icons/ic-upload-line.svg",
+          "style": "line",
+          "object": "upload",
+          "col": 0,
+          "row": 4,
+          "x": 8,
+          "y": 144,
+          "ink_ratio": 0.177824,
+          "bbox": [
+            2,
+            2,
+            17,
+            16
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-upload-fill",
+          "source": "icons/ic-upload-fill.svg",
+          "style": "fill",
+          "object": "upload",
+          "col": 1,
+          "row": 4,
+          "x": 39,
+          "y": 144,
+          "ink_ratio": 0.278627,
+          "bbox": [
+            2,
+            1,
+            17,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-import-line",
+          "source": "icons/ic-import-line.svg",
+          "style": "line",
+          "object": "import",
+          "col": 2,
+          "row": 4,
+          "x": 70,
+          "y": 144,
+          "ink_ratio": 0.169294,
+          "bbox": [
+            3,
+            1,
+            16,
+            16
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-import-fill",
+          "source": "icons/ic-import-fill.svg",
+          "style": "fill",
+          "object": "import",
+          "col": 3,
+          "row": 4,
+          "x": 101,
+          "y": 144,
+          "ink_ratio": 0.288627,
+          "bbox": [
+            2,
+            0,
+            17,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-export-line",
+          "source": "icons/ic-export-line.svg",
+          "style": "line",
+          "object": "export",
+          "col": 4,
+          "row": 4,
+          "x": 132,
+          "y": 144,
+          "ink_ratio": 0.172157,
+          "bbox": [
+            3,
+            1,
+            16,
+            16
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-export-fill",
+          "source": "icons/ic-export-fill.svg",
+          "style": "fill",
+          "object": "export",
+          "col": 5,
+          "row": 4,
+          "x": 163,
+          "y": 144,
+          "ink_ratio": 0.294255,
+          "bbox": [
+            2,
+            0,
+            17,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-refresh-line",
+          "source": "icons/ic-refresh-line.svg",
+          "style": "line",
+          "object": "refresh",
+          "col": 6,
+          "row": 4,
+          "x": 194,
+          "y": 144,
+          "ink_ratio": 0.194686,
+          "bbox": [
+            2,
+            0,
+            18,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-refresh-fill",
+          "source": "icons/ic-refresh-fill.svg",
+          "style": "fill",
+          "object": "refresh",
+          "col": 7,
+          "row": 4,
+          "x": 225,
+          "y": 144,
+          "ink_ratio": 0.282588,
+          "bbox": [
+            2,
+            1,
+            17,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-more-horizontal-line",
+          "source": "icons/ic-more-horizontal-line.svg",
+          "style": "line",
+          "object": "more-horizontal",
+          "col": 0,
+          "row": 5,
+          "x": 8,
+          "y": 175,
+          "ink_ratio": 0.050039,
+          "bbox": [
+            3,
+            8,
+            16,
+            11
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-more-horizontal-fill",
+          "source": "icons/ic-more-horizontal-fill.svg",
+          "style": "fill",
+          "object": "more-horizontal",
+          "col": 1,
+          "row": 5,
+          "x": 39,
+          "y": 175,
+          "ink_ratio": 0.060078,
+          "bbox": [
+            2,
+            8,
+            17,
+            11
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-more-vertical-line",
+          "source": "icons/ic-more-vertical-line.svg",
+          "style": "line",
+          "object": "more-vertical",
+          "col": 2,
+          "row": 5,
+          "x": 70,
+          "y": 175,
+          "ink_ratio": 0.050039,
+          "bbox": [
+            8,
+            3,
+            11,
+            16
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-more-vertical-fill",
+          "source": "icons/ic-more-vertical-fill.svg",
+          "style": "fill",
+          "object": "more-vertical",
+          "col": 3,
+          "row": 5,
+          "x": 101,
+          "y": 175,
+          "ink_ratio": 0.060078,
+          "bbox": [
+            8,
+            2,
+            11,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-close-line",
+          "source": "icons/ic-close-line.svg",
+          "style": "line",
+          "object": "close",
+          "col": 4,
+          "row": 5,
+          "x": 132,
+          "y": 175,
+          "ink_ratio": 0.136275,
+          "bbox": [
+            4,
+            4,
+            15,
+            15
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-close-fill",
+          "source": "icons/ic-close-fill.svg",
+          "style": "fill",
+          "object": "close",
+          "col": 5,
+          "row": 5,
+          "x": 163,
+          "y": 175,
+          "ink_ratio": 0.205176,
+          "bbox": [
+            3,
+            3,
+            16,
+            16
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-check-line",
+          "source": "icons/ic-check-line.svg",
+          "style": "line",
+          "object": "check",
+          "col": 6,
+          "row": 5,
+          "x": 194,
+          "y": 175,
+          "ink_ratio": 0.091941,
+          "bbox": [
+            2,
+            4,
+            17,
+            15
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-check-fill",
+          "source": "icons/ic-check-fill.svg",
+          "style": "fill",
+          "object": "check",
+          "col": 7,
+          "row": 5,
+          "x": 225,
+          "y": 175,
+          "ink_ratio": 0.134137,
+          "bbox": [
+            1,
+            3,
+            18,
+            15
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-warning-line",
+          "source": "icons/ic-warning-line.svg",
+          "style": "line",
+          "object": "warning",
+          "col": 0,
+          "row": 6,
+          "x": 8,
+          "y": 206,
+          "ink_ratio": 0.228529,
+          "bbox": [
+            1,
+            2,
+            18,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-warning-fill",
+          "source": "icons/ic-warning-fill.svg",
+          "style": "fill",
+          "object": "warning",
+          "col": 1,
+          "row": 6,
+          "x": 39,
+          "y": 206,
+          "ink_ratio": 0.345863,
+          "bbox": [
+            1,
+            1,
+            19,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-info-line",
+          "source": "icons/ic-info-line.svg",
+          "style": "line",
+          "object": "info",
+          "col": 2,
+          "row": 6,
+          "x": 70,
+          "y": 206,
+          "ink_ratio": 0.215686,
+          "bbox": [
+            2,
+            2,
+            17,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-info-fill",
+          "source": "icons/ic-info-fill.svg",
+          "style": "fill",
+          "object": "info",
+          "col": 3,
+          "row": 6,
+          "x": 101,
+          "y": 206,
+          "ink_ratio": 0.409059,
+          "bbox": [
+            2,
+            2,
+            17,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-help-line",
+          "source": "icons/ic-help-line.svg",
+          "style": "line",
+          "object": "help",
+          "col": 4,
+          "row": 6,
+          "x": 132,
+          "y": 206,
+          "ink_ratio": 0.250912,
+          "bbox": [
+            2,
+            2,
+            17,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-help-fill",
+          "source": "icons/ic-help-fill.svg",
+          "style": "fill",
+          "object": "help",
+          "col": 5,
+          "row": 6,
+          "x": 163,
+          "y": 206,
+          "ink_ratio": 0.366882,
+          "bbox": [
+            2,
+            2,
+            17,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-link-line",
+          "source": "icons/ic-link-line.svg",
+          "style": "line",
+          "object": "link",
+          "col": 6,
+          "row": 6,
+          "x": 194,
+          "y": 206,
+          "ink_ratio": 0.145098,
+          "bbox": [
+            1,
+            5,
+            18,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-link-fill",
+          "source": "icons/ic-link-fill.svg",
+          "style": "fill",
+          "object": "link",
+          "col": 7,
+          "row": 6,
+          "x": 225,
+          "y": 206,
+          "ink_ratio": 0.263882,
+          "bbox": [
+            1,
+            5,
+            18,
+            14
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-external-link-line",
+          "source": "icons/ic-external-link-line.svg",
+          "style": "line",
+          "object": "external-link",
+          "col": 0,
+          "row": 7,
+          "x": 8,
+          "y": 237,
+          "ink_ratio": 0.239196,
+          "bbox": [
+            2,
+            2,
+            17,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-external-link-fill",
+          "source": "icons/ic-external-link-fill.svg",
+          "style": "fill",
+          "object": "external-link",
+          "col": 1,
+          "row": 7,
+          "x": 39,
+          "y": 237,
+          "ink_ratio": 0.302667,
+          "bbox": [
+            3,
+            2,
+            18,
+            15
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-calendar-line",
+          "source": "icons/ic-calendar-line.svg",
+          "style": "line",
+          "object": "calendar",
+          "col": 2,
+          "row": 7,
+          "x": 70,
+          "y": 237,
+          "ink_ratio": 0.299451,
+          "bbox": [
+            1,
+            1,
+            18,
+            18
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-calendar-fill",
+          "source": "icons/ic-calendar-fill.svg",
+          "style": "fill",
+          "object": "calendar",
+          "col": 3,
+          "row": 7,
+          "x": 101,
+          "y": 237,
+          "ink_ratio": 0.498735,
+          "bbox": [
+            2,
+            0,
+            17,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-clock-line",
+          "source": "icons/ic-clock-line.svg",
+          "style": "line",
+          "object": "clock",
+          "col": 4,
+          "row": 7,
+          "x": 132,
+          "y": 237,
+          "ink_ratio": 0.224108,
+          "bbox": [
+            2,
+            2,
+            17,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-clock-fill",
+          "source": "icons/ic-clock-fill.svg",
+          "style": "fill",
+          "object": "clock",
+          "col": 5,
+          "row": 7,
+          "x": 163,
+          "y": 237,
+          "ink_ratio": 0.335196,
+          "bbox": [
+            1,
+            1,
+            18,
+            18
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-lock-line",
+          "source": "icons/ic-lock-line.svg",
+          "style": "line",
+          "object": "lock",
+          "col": 6,
+          "row": 7,
+          "x": 194,
+          "y": 237,
+          "ink_ratio": 0.224824,
+          "bbox": [
+            3,
+            4,
+            16,
+            18
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-lock-fill",
+          "source": "icons/ic-lock-fill.svg",
+          "style": "fill",
+          "object": "lock",
+          "col": 7,
+          "row": 7,
+          "x": 225,
+          "y": 237,
+          "ink_ratio": 0.362,
+          "bbox": [
+            3,
+            3,
+            16,
+            17
+          ],
+          "out_of_grid": false
+        }
+      ],
+      "min_gap_px": 12,
+      "min_gap_pair": {
+        "a": "ic-user-group-line",
+        "b": "ic-delete-line",
+        "px": 12
+      },
+      "edge_overflow": [],
+      "blank_cells": [],
+      "ink_ratio_min": 0.050039,
+      "ink_ratio_max": 0.498735
+    },
+    {
+      "size": 24,
+      "gap": 13,
+      "cell": 37,
+      "width": 299,
+      "height": 311,
+      "icons": 64,
+      "cells": [
+        {
+          "name": "ic-home-line",
+          "source": "icons/ic-home-line.svg",
+          "style": "line",
+          "object": "home",
+          "col": 0,
+          "row": 0,
+          "x": 8,
+          "y": 20,
+          "ink_ratio": 0.247535,
+          "bbox": [
+            2,
+            2,
+            21,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-home-fill",
+          "source": "icons/ic-home-fill.svg",
+          "style": "fill",
+          "object": "home",
+          "col": 1,
+          "row": 0,
+          "x": 45,
+          "y": 20,
+          "ink_ratio": 0.455481,
+          "bbox": [
+            2,
+            2,
+            21,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-dashboard-line",
+          "source": "icons/ic-dashboard-line.svg",
+          "style": "line",
+          "object": "dashboard",
+          "col": 2,
+          "row": 0,
+          "x": 82,
+          "y": 20,
+          "ink_ratio": 0.375,
+          "bbox": [
+            2,
+            2,
+            21,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-dashboard-fill",
+          "source": "icons/ic-dashboard-fill.svg",
+          "style": "fill",
+          "object": "dashboard",
+          "col": 3,
+          "row": 0,
+          "x": 119,
+          "y": 20,
+          "ink_ratio": 0.375912,
+          "bbox": [
+            3,
+            3,
+            21,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-menu-line",
+          "source": "icons/ic-menu-line.svg",
+          "style": "line",
+          "object": "menu",
+          "col": 4,
+          "row": 0,
+          "x": 156,
+          "y": 20,
+          "ink_ratio": 0.194281,
+          "bbox": [
+            2,
+            5,
+            21,
+            18
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-menu-fill",
+          "source": "icons/ic-menu-fill.svg",
+          "style": "fill",
+          "object": "menu",
+          "col": 5,
+          "row": 0,
+          "x": 193,
+          "y": 20,
+          "ink_ratio": 0.322576,
+          "bbox": [
+            1,
+            4,
+            22,
+            19
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-search-line",
+          "source": "icons/ic-search-line.svg",
+          "style": "line",
+          "object": "search",
+          "col": 6,
+          "row": 0,
+          "x": 230,
+          "y": 20,
+          "ink_ratio": 0.166667,
+          "bbox": [
+            3,
+            3,
+            21,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-search-fill",
+          "source": "icons/ic-search-fill.svg",
+          "style": "fill",
+          "object": "search",
+          "col": 7,
+          "row": 0,
+          "x": 267,
+          "y": 20,
+          "ink_ratio": 0.251484,
+          "bbox": [
+            2,
+            2,
+            22,
+            22
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-filter-line",
+          "source": "icons/ic-filter-line.svg",
+          "style": "line",
+          "object": "filter",
+          "col": 0,
+          "row": 1,
+          "x": 8,
+          "y": 57,
+          "ink_ratio": 0.185498,
+          "bbox": [
+            2,
+            4,
+            21,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-filter-fill",
+          "source": "icons/ic-filter-fill.svg",
+          "style": "fill",
+          "object": "filter",
+          "col": 1,
+          "row": 1,
+          "x": 45,
+          "y": 57,
+          "ink_ratio": 0.225048,
+          "bbox": [
+            2,
+            4,
+            21,
+            22
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-sort-line",
+          "source": "icons/ic-sort-line.svg",
+          "style": "line",
+          "object": "sort",
+          "col": 2,
+          "row": 1,
+          "x": 82,
+          "y": 57,
+          "ink_ratio": 0.181509,
+          "bbox": [
+            3,
+            3,
+            20,
+            20
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-sort-fill",
+          "source": "icons/ic-sort-fill.svg",
+          "style": "fill",
+          "object": "sort",
+          "col": 3,
+          "row": 1,
+          "x": 119,
+          "y": 57,
+          "ink_ratio": 0.274946,
+          "bbox": [
+            2,
+            2,
+            21,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-settings-line",
+          "source": "icons/ic-settings-line.svg",
+          "style": "line",
+          "object": "settings",
+          "col": 4,
+          "row": 1,
+          "x": 156,
+          "y": 57,
+          "ink_ratio": 0.231958,
+          "bbox": [
+            3,
+            3,
+            20,
+            20
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-settings-fill",
+          "source": "icons/ic-settings-fill.svg",
+          "style": "fill",
+          "object": "settings",
+          "col": 5,
+          "row": 1,
+          "x": 193,
+          "y": 57,
+          "ink_ratio": 0.364883,
+          "bbox": [
+            1,
+            1,
+            22,
+            22
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-notification-line",
+          "source": "icons/ic-notification-line.svg",
+          "style": "line",
+          "object": "notification",
+          "col": 6,
+          "row": 1,
+          "x": 230,
+          "y": 57,
+          "ink_ratio": 0.208047,
+          "bbox": [
+            2,
+            1,
+            21,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-notification-fill",
+          "source": "icons/ic-notification-fill.svg",
+          "style": "fill",
+          "object": "notification",
+          "col": 7,
+          "row": 1,
+          "x": 267,
+          "y": 57,
+          "ink_ratio": 0.393736,
+          "bbox": [
+            2,
+            3,
+            21,
+            22
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-user-line",
+          "source": "icons/ic-user-line.svg",
+          "style": "line",
+          "object": "user",
+          "col": 0,
+          "row": 2,
+          "x": 8,
+          "y": 94,
+          "ink_ratio": 0.184137,
+          "bbox": [
+            3,
+            2,
+            20,
+            22
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-user-fill",
+          "source": "icons/ic-user-fill.svg",
+          "style": "fill",
+          "object": "user",
+          "col": 1,
+          "row": 2,
+          "x": 45,
+          "y": 94,
+          "ink_ratio": 0.280828,
+          "bbox": [
+            4,
+            3,
+            19,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-user-group-line",
+          "source": "icons/ic-user-group-line.svg",
+          "style": "line",
+          "object": "user-group",
+          "col": 2,
+          "row": 2,
+          "x": 82,
+          "y": 94,
+          "ink_ratio": 0.237446,
+          "bbox": [
+            2,
+            3,
+            22,
+            22
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-user-group-fill",
+          "source": "icons/ic-user-group-fill.svg",
+          "style": "fill",
+          "object": "user-group",
+          "col": 3,
+          "row": 2,
+          "x": 119,
+          "y": 94,
+          "ink_ratio": 0.346827,
+          "bbox": [
+            2,
+            2,
+            22,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-logout-line",
+          "source": "icons/ic-logout-line.svg",
+          "style": "line",
+          "object": "logout",
+          "col": 4,
+          "row": 2,
+          "x": 156,
+          "y": 94,
+          "ink_ratio": 0.173843,
+          "bbox": [
+            3,
+            2,
+            21,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-logout-fill",
+          "source": "icons/ic-logout-fill.svg",
+          "style": "fill",
+          "object": "logout",
+          "col": 5,
+          "row": 2,
+          "x": 193,
+          "y": 94,
+          "ink_ratio": 0.243171,
+          "bbox": [
+            2,
+            2,
+            21,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-add-line",
+          "source": "icons/ic-add-line.svg",
+          "style": "line",
+          "object": "add",
+          "col": 6,
+          "row": 2,
+          "x": 230,
+          "y": 94,
+          "ink_ratio": 0.302996,
+          "bbox": [
+            2,
+            2,
+            21,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-add-fill",
+          "source": "icons/ic-add-fill.svg",
+          "style": "fill",
+          "object": "add",
+          "col": 7,
+          "row": 2,
+          "x": 267,
+          "y": 94,
+          "ink_ratio": 0.294907,
+          "bbox": [
+            3,
+            3,
+            21,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-edit-line",
+          "source": "icons/ic-edit-line.svg",
+          "style": "line",
+          "object": "edit",
+          "col": 0,
+          "row": 3,
+          "x": 8,
+          "y": 131,
+          "ink_ratio": 0.164474,
+          "bbox": [
+            2,
+            2,
+            21,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-edit-fill",
+          "source": "icons/ic-edit-fill.svg",
+          "style": "fill",
+          "object": "edit",
+          "col": 1,
+          "row": 3,
+          "x": 45,
+          "y": 131,
+          "ink_ratio": 0.209402,
+          "bbox": [
+            1,
+            2,
+            21,
+            22
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-delete-line",
+          "source": "icons/ic-delete-line.svg",
+          "style": "line",
+          "object": "delete",
+          "col": 2,
+          "row": 3,
+          "x": 82,
+          "y": 131,
+          "ink_ratio": 0.285199,
+          "bbox": [
+            2,
+            1,
+            21,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-delete-fill",
+          "source": "icons/ic-delete-fill.svg",
+          "style": "fill",
+          "object": "delete",
+          "col": 3,
+          "row": 3,
+          "x": 119,
+          "y": 131,
+          "ink_ratio": 0.334382,
+          "bbox": [
+            2,
+            3,
+            21,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-copy-line",
+          "source": "icons/ic-copy-line.svg",
+          "style": "line",
+          "object": "copy",
+          "col": 4,
+          "row": 3,
+          "x": 156,
+          "y": 131,
+          "ink_ratio": 0.254916,
+          "bbox": [
+            2,
+            2,
+            21,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-copy-fill",
+          "source": "icons/ic-copy-fill.svg",
+          "style": "fill",
+          "object": "copy",
+          "col": 5,
+          "row": 3,
+          "x": 193,
+          "y": 131,
+          "ink_ratio": 0.238235,
+          "bbox": [
+            3,
+            3,
+            20,
+            20
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-download-line",
+          "source": "icons/ic-download-line.svg",
+          "style": "line",
+          "object": "download",
+          "col": 6,
+          "row": 3,
+          "x": 230,
+          "y": 131,
+          "ink_ratio": 0.1753,
+          "bbox": [
+            3,
+            2,
+            20,
+            20
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-download-fill",
+          "source": "icons/ic-download-fill.svg",
+          "style": "fill",
+          "object": "download",
+          "col": 7,
+          "row": 3,
+          "x": 267,
+          "y": 131,
+          "ink_ratio": 0.276688,
+          "bbox": [
+            2,
+            1,
+            21,
+            20
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-upload-line",
+          "source": "icons/ic-upload-line.svg",
+          "style": "line",
+          "object": "upload",
+          "col": 0,
+          "row": 4,
+          "x": 8,
+          "y": 168,
+          "ink_ratio": 0.1753,
+          "bbox": [
+            3,
+            2,
+            20,
+            20
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-upload-fill",
+          "source": "icons/ic-upload-fill.svg",
+          "style": "fill",
+          "object": "upload",
+          "col": 1,
+          "row": 4,
+          "x": 45,
+          "y": 168,
+          "ink_ratio": 0.279303,
+          "bbox": [
+            2,
+            1,
+            21,
+            20
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-import-line",
+          "source": "icons/ic-import-line.svg",
+          "style": "line",
+          "object": "import",
+          "col": 2,
+          "row": 4,
+          "x": 82,
+          "y": 168,
+          "ink_ratio": 0.175041,
+          "bbox": [
+            3,
+            2,
+            20,
+            20
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-import-fill",
+          "source": "icons/ic-import-fill.svg",
+          "style": "fill",
+          "object": "import",
+          "col": 3,
+          "row": 4,
+          "x": 119,
+          "y": 168,
+          "ink_ratio": 0.286629,
+          "bbox": [
+            2,
+            1,
+            21,
+            20
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-export-line",
+          "source": "icons/ic-export-line.svg",
+          "style": "line",
+          "object": "export",
+          "col": 4,
+          "row": 4,
+          "x": 156,
+          "y": 168,
+          "ink_ratio": 0.177451,
+          "bbox": [
+            3,
+            2,
+            20,
+            20
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-export-fill",
+          "source": "icons/ic-export-fill.svg",
+          "style": "fill",
+          "object": "export",
+          "col": 5,
+          "row": 4,
+          "x": 193,
+          "y": 168,
+          "ink_ratio": 0.289243,
+          "bbox": [
+            2,
+            1,
+            21,
+            20
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-refresh-line",
+          "source": "icons/ic-refresh-line.svg",
+          "style": "line",
+          "object": "refresh",
+          "col": 6,
+          "row": 4,
+          "x": 230,
+          "y": 168,
+          "ink_ratio": 0.195847,
+          "bbox": [
+            3,
+            1,
+            22,
+            20
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-refresh-fill",
+          "source": "icons/ic-refresh-fill.svg",
+          "style": "fill",
+          "object": "refresh",
+          "col": 7,
+          "row": 4,
+          "x": 267,
+          "y": 168,
+          "ink_ratio": 0.276137,
+          "bbox": [
+            2,
+            1,
+            21,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-more-horizontal-line",
+          "source": "icons/ic-more-horizontal-line.svg",
+          "style": "line",
+          "object": "more-horizontal",
+          "col": 0,
+          "row": 5,
+          "x": 8,
+          "y": 205,
+          "ink_ratio": 0.047903,
+          "bbox": [
+            3,
+            10,
+            20,
+            13
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-more-horizontal-fill",
+          "source": "icons/ic-more-horizontal-fill.svg",
+          "style": "fill",
+          "object": "more-horizontal",
+          "col": 1,
+          "row": 5,
+          "x": 45,
+          "y": 205,
+          "ink_ratio": 0.056863,
+          "bbox": [
+            3,
+            10,
+            20,
+            13
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-more-vertical-line",
+          "source": "icons/ic-more-vertical-line.svg",
+          "style": "line",
+          "object": "more-vertical",
+          "col": 2,
+          "row": 5,
+          "x": 82,
+          "y": 205,
+          "ink_ratio": 0.047903,
+          "bbox": [
+            10,
+            3,
+            13,
+            20
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-more-vertical-fill",
+          "source": "icons/ic-more-vertical-fill.svg",
+          "style": "fill",
+          "object": "more-vertical",
+          "col": 3,
+          "row": 5,
+          "x": 119,
+          "y": 205,
+          "ink_ratio": 0.056863,
+          "bbox": [
+            10,
+            3,
+            13,
+            20
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-close-line",
+          "source": "icons/ic-close-line.svg",
+          "style": "line",
+          "object": "close",
+          "col": 4,
+          "row": 5,
+          "x": 156,
+          "y": 205,
+          "ink_ratio": 0.119308,
+          "bbox": [
+            5,
+            5,
+            18,
+            18
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-close-fill",
+          "source": "icons/ic-close-fill.svg",
+          "style": "fill",
+          "object": "close",
+          "col": 5,
+          "row": 5,
+          "x": 193,
+          "y": 205,
+          "ink_ratio": 0.211356,
+          "bbox": [
+            4,
+            4,
+            19,
+            19
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-check-line",
+          "source": "icons/ic-check-line.svg",
+          "style": "line",
+          "object": "check",
+          "col": 6,
+          "row": 5,
+          "x": 230,
+          "y": 205,
+          "ink_ratio": 0.086581,
+          "bbox": [
+            2,
+            5,
+            21,
+            18
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-check-fill",
+          "source": "icons/ic-check-fill.svg",
+          "style": "fill",
+          "object": "check",
+          "col": 7,
+          "row": 5,
+          "x": 267,
+          "y": 205,
+          "ink_ratio": 0.140332,
+          "bbox": [
+            1,
+            4,
+            21,
+            18
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-warning-line",
+          "source": "icons/ic-warning-line.svg",
+          "style": "line",
+          "object": "warning",
+          "col": 0,
+          "row": 6,
+          "x": 8,
+          "y": 242,
+          "ink_ratio": 0.229589,
+          "bbox": [
+            1,
+            2,
+            22,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-warning-fill",
+          "source": "icons/ic-warning-fill.svg",
+          "style": "fill",
+          "object": "warning",
+          "col": 1,
+          "row": 6,
+          "x": 45,
+          "y": 242,
+          "ink_ratio": 0.348992,
+          "bbox": [
+            1,
+            2,
+            22,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-info-line",
+          "source": "icons/ic-info-line.svg",
+          "style": "line",
+          "object": "info",
+          "col": 2,
+          "row": 6,
+          "x": 82,
+          "y": 242,
+          "ink_ratio": 0.221446,
+          "bbox": [
+            2,
+            2,
+            21,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-info-fill",
+          "source": "icons/ic-info-fill.svg",
+          "style": "fill",
+          "object": "info",
+          "col": 3,
+          "row": 6,
+          "x": 119,
+          "y": 242,
+          "ink_ratio": 0.411887,
+          "bbox": [
+            3,
+            3,
+            20,
+            20
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-help-line",
+          "source": "icons/ic-help-line.svg",
+          "style": "line",
+          "object": "help",
+          "col": 4,
+          "row": 6,
+          "x": 156,
+          "y": 242,
+          "ink_ratio": 0.25512,
+          "bbox": [
+            2,
+            2,
+            21,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-help-fill",
+          "source": "icons/ic-help-fill.svg",
+          "style": "fill",
+          "object": "help",
+          "col": 5,
+          "row": 6,
+          "x": 193,
+          "y": 242,
+          "ink_ratio": 0.37165,
+          "bbox": [
+            3,
+            3,
+            20,
+            20
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-link-line",
+          "source": "icons/ic-link-line.svg",
+          "style": "line",
+          "object": "link",
+          "col": 6,
+          "row": 6,
+          "x": 230,
+          "y": 242,
+          "ink_ratio": 0.1503,
+          "bbox": [
+            2,
+            6,
+            21,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-link-fill",
+          "source": "icons/ic-link-fill.svg",
+          "style": "fill",
+          "object": "link",
+          "col": 7,
+          "row": 6,
+          "x": 267,
+          "y": 242,
+          "ink_ratio": 0.260131,
+          "bbox": [
+            1,
+            6,
+            22,
+            17
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-external-link-line",
+          "source": "icons/ic-external-link-line.svg",
+          "style": "line",
+          "object": "external-link",
+          "col": 0,
+          "row": 7,
+          "x": 8,
+          "y": 279,
+          "ink_ratio": 0.237248,
+          "bbox": [
+            3,
+            2,
+            21,
+            20
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-external-link-fill",
+          "source": "icons/ic-external-link-fill.svg",
+          "style": "fill",
+          "object": "external-link",
+          "col": 1,
+          "row": 7,
+          "x": 45,
+          "y": 279,
+          "ink_ratio": 0.304228,
+          "bbox": [
+            4,
+            2,
+            21,
+            19
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-calendar-line",
+          "source": "icons/ic-calendar-line.svg",
+          "style": "line",
+          "object": "calendar",
+          "col": 2,
+          "row": 7,
+          "x": 82,
+          "y": 279,
+          "ink_ratio": 0.308633,
+          "bbox": [
+            2,
+            1,
+            21,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-calendar-fill",
+          "source": "icons/ic-calendar-fill.svg",
+          "style": "fill",
+          "object": "calendar",
+          "col": 3,
+          "row": 7,
+          "x": 119,
+          "y": 279,
+          "ink_ratio": 0.485199,
+          "bbox": [
+            3,
+            1,
+            21,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-clock-line",
+          "source": "icons/ic-clock-line.svg",
+          "style": "line",
+          "object": "clock",
+          "col": 4,
+          "row": 7,
+          "x": 156,
+          "y": 279,
+          "ink_ratio": 0.230147,
+          "bbox": [
+            2,
+            2,
+            21,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-clock-fill",
+          "source": "icons/ic-clock-fill.svg",
+          "style": "fill",
+          "object": "clock",
+          "col": 5,
+          "row": 7,
+          "x": 193,
+          "y": 279,
+          "ink_ratio": 0.326253,
+          "bbox": [
+            2,
+            2,
+            21,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-lock-line",
+          "source": "icons/ic-lock-line.svg",
+          "style": "line",
+          "object": "lock",
+          "col": 6,
+          "row": 7,
+          "x": 230,
+          "y": 279,
+          "ink_ratio": 0.221364,
+          "bbox": [
+            3,
+            5,
+            20,
+            21
+          ],
+          "out_of_grid": false
+        },
+        {
+          "name": "ic-lock-fill",
+          "source": "icons/ic-lock-fill.svg",
+          "style": "fill",
+          "object": "lock",
+          "col": 7,
+          "row": 7,
+          "x": 267,
+          "y": 279,
+          "ink_ratio": 0.357721,
+          "bbox": [
+            4,
+            4,
+            19,
+            21
+          ],
+          "out_of_grid": false
+        }
+      ],
+      "min_gap_px": 15,
+      "min_gap_pair": {
+        "a": "ic-user-group-line",
+        "b": "ic-delete-line",
+        "px": 15
+      },
+      "edge_overflow": [],
+      "blank_cells": [],
+      "ink_ratio_min": 0.047903,
+      "ink_ratio_max": 0.485199
+    }
+  ],
+  "generated_by": "tools/overview.py",
+  "sheets": [
+    {
+      "size": 16,
+      "file": "overview/overview-16.png",
+      "width": 207,
+      "height": 219,
+      "icons": 64
+    },
+    {
+      "size": 20,
+      "file": "overview/overview-20.png",
+      "width": 253,
+      "height": 265,
+      "icons": 64
+    },
+    {
+      "size": 24,
+      "file": "overview/overview-24.png",
+      "width": 299,
+      "height": 311,
+      "icons": 64
+    }
+  ]
+}

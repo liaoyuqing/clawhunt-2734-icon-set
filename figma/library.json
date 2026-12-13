@@ -1,0 +1,655 @@
+{
+  "schema": "clawhunt-figma-library/1",
+  "note": "Editable component source for the 32 objects. One component set per object, one variant per style, variant names are exactly line and fill.",
+  "grid": {
+    "canvas": 24,
+    "viewBox": "0 0 24 24"
+  },
+  "component_sets": [
+    {
+      "component_set": "home",
+      "usage": "顶部导航：回到工作台首页",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-home-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-home-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "dashboard",
+      "usage": "侧边导航：指标与看板总览",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-dashboard-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-dashboard-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "menu",
+      "usage": "全局汉堡菜单：展开主导航",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-menu-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-menu-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "search",
+      "usage": "全局搜索：检索会员、商机与文档",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-search-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-search-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "filter",
+      "usage": "列表筛选：打开条件过滤面板",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-filter-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-filter-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "sort",
+      "usage": "列表排序：切换升序与降序",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-sort-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-sort-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "settings",
+      "usage": "个人与系统设置入口",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-settings-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-settings-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "notification",
+      "usage": "顶部通知铃：未读消息提醒",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-notification-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-notification-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "user",
+      "usage": "当前用户头像与个人菜单",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-user-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-user-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "user-group",
+      "usage": "会员企业与用户组管理",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-user-group-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-user-group-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "logout",
+      "usage": "退出登录",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-logout-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-logout-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "add",
+      "usage": "新增：新建会员、联系人、项目",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-add-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-add-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "edit",
+      "usage": "编辑：修改当前记录",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-edit-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-edit-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "delete",
+      "usage": "删除：移除记录（软删除）",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-delete-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-delete-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "copy",
+      "usage": "复制：复制链接或记录编号",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-copy-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-copy-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "download",
+      "usage": "下载：导出单个附件",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-download-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-download-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "upload",
+      "usage": "上传：把文件附加到记录",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-upload-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-upload-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "import",
+      "usage": "批量导入：表格数据入库",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-import-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-import-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "export",
+      "usage": "批量导出：摊平表格数据",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-export-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-export-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "refresh",
+      "usage": "刷新：重新加载当前列表",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-refresh-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-refresh-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "more-horizontal",
+      "usage": "横向更多操作",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-more-horizontal-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-more-horizontal-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "more-vertical",
+      "usage": "纵向更多操作",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-more-vertical-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-more-vertical-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "close",
+      "usage": "关闭：撤销对话框或面板",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-close-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-close-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "check",
+      "usage": "勾选：确认或标记完成",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-check-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-check-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "warning",
+      "usage": "警告：风险提示与异常",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-warning-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-warning-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "info",
+      "usage": "信息：中性说明提示",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-info-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-info-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "help",
+      "usage": "帮助：打开使用说明",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-help-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-help-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "link",
+      "usage": "链接：复制站内页面地址",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-link-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-link-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "external-link",
+      "usage": "外部链接：跳转站外或合作方",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-external-link-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-external-link-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "calendar",
+      "usage": "日历：选择预约与会面日期",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-calendar-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-calendar-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "clock",
+      "usage": "时钟：时间与倒计时",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-clock-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-clock-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    },
+    {
+      "component_set": "lock",
+      "usage": "锁定：权限控制与私有数据",
+      "variants": [
+        {
+          "name": "line",
+          "file": "icons/ic-lock-line.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        },
+        {
+          "name": "fill",
+          "file": "icons/ic-lock-fill.svg",
+          "width": 24,
+          "height": 24,
+          "paint": "currentColor"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "objects": 32,
+    "variants_per_set": 2,
+    "components": 64
+  }
+}

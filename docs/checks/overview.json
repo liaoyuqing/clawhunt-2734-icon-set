@@ -1,0 +1,50 @@
+{
+  "16": {
+    "width": 207,
+    "height": 219,
+    "icons": 64,
+    "blank": [],
+    "out_of_grid": [],
+    "out_of_band": [],
+    "min_gap_px": 10,
+    "min_gap_pair": [
+      "ic-delete-fill",
+      "ic-import-fill"
+    ],
+    "ink_min": 0.053064,
+    "ink_max": 0.498499,
+    "png_max_channel_diff": 0
+  },
+  "20": {
+    "width": 253,
+    "height": 265,
+    "icons": 64,
+    "blank": [],
+    "out_of_grid": [],
+    "out_of_band": [],
+    "min_gap_px": 12,
+    "min_gap_pair": [
+      "ic-user-group-line",
+      "ic-delete-line"
+    ],
+    "ink_min": 0.050039,
+    "ink_max": 0.498735,
+    "png_max_channel_diff": 0
+  },
+  "24": {
+    "width": 299,
+    "height": 311,
+    "icons": 64,
+    "blank": [],
+    "out_of_grid": [],
+    "out_of_band": [],
+    "min_gap_px": 15,
+    "min_gap_pair": [
+      "ic-edit-fill",
+      "ic-upload-fill"
+    ],
+    "ink_min": 0.047903,
+    "ink_max": 0.485199,
+    "png_max_channel_diff": 0
+  }
+}

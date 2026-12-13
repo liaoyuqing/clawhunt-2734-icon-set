@@ -1,0 +1,61 @@
+{
+  "schema": "clawhunt-icon-draw-spec/1",
+  "grid": {
+    "canvas": 24,
+    "key_shapes": {
+      "square": [
+        2,
+        2,
+        20,
+        20
+      ],
+      "circle": [
+        2,
+        2,
+        20,
+        20
+      ],
+      "portrait": [
+        5,
+        2,
+        14,
+        20
+      ],
+      "landscape": [
+        2,
+        5,
+        20,
+        14
+      ],
+      "rounded_square": [
+        3,
+        3,
+        18,
+        18
+      ]
+    },
+    "inner_circle_center": [
+      12,
+      12
+    ],
+    "inner_circle_radius": 7.5
+  },
+  "stroke": {
+    "width": 1.75,
+    "linecap": "round",
+    "linejoin": "round"
+  },
+  "corner_radius": {
+    "large_shape": 2,
+    "small_detail": 1.5
+  },
+  "clear_space_inset": 2,
+  "color": "currentColor",
+  "rules": [
+    "线宽固定 1.75，端点与拐角全部 round",
+    "外框只允许五种关键形状，坐标取整或 .5",
+    "面性由线性同源推导：闭合轮廓→填充，开放笔画→加粗外描边",
+    "16 px 简化版在 24 网格上预先加粗并放大开口，栅格化后 1 px 实心笔画",
+    "禁止 image/label/foreignObject 节点，颜色只允许 currentColor 或 none"
+  ]
+}

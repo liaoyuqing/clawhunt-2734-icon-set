@@ -1,0 +1,578 @@
+[
+  {
+    "name": "ic-home-line",
+    "object": "home",
+    "style": "line",
+    "file": "icons/ic-home-line.svg",
+    "usage": "顶部导航：回到工作台首页",
+    "sha256": "9afb666f070ea4f7f05b134df3723588bd552a737659d02106b7e1bcf4357560",
+    "bytes": 570
+  },
+  {
+    "name": "ic-home-fill",
+    "object": "home",
+    "style": "fill",
+    "file": "icons/ic-home-fill.svg",
+    "usage": "顶部导航：回到工作台首页",
+    "sha256": "50061a51487a2bde550388de90f31518092b4b9d2404c15a66363d631cf27f2e",
+    "bytes": 660
+  },
+  {
+    "name": "ic-dashboard-line",
+    "object": "dashboard",
+    "style": "line",
+    "file": "icons/ic-dashboard-line.svg",
+    "usage": "侧边导航：指标与看板总览",
+    "sha256": "b8ad5006f1c29b5168e0634bfa98013bfd80b7c0544ad056c5e449190ab9761a",
+    "bytes": 537
+  },
+  {
+    "name": "ic-dashboard-fill",
+    "object": "dashboard",
+    "style": "fill",
+    "file": "icons/ic-dashboard-fill.svg",
+    "usage": "侧边导航：指标与看板总览",
+    "sha256": "1b701d7b58ebb4604deeb6e7761eb6fc5bbb21c08a0e8f6bd4d857daed5d8192",
+    "bytes": 1873
+  },
+  {
+    "name": "ic-menu-line",
+    "object": "menu",
+    "style": "line",
+    "file": "icons/ic-menu-line.svg",
+    "usage": "全局汉堡菜单：展开主导航",
+    "sha256": "817e144583547d2f1737e4edeb47de488f3a387829169a6129a5db55991c932e",
+    "bytes": 442
+  },
+  {
+    "name": "ic-menu-fill",
+    "object": "menu",
+    "style": "fill",
+    "file": "icons/ic-menu-fill.svg",
+    "usage": "全局汉堡菜单：展开主导航",
+    "sha256": "20459599fe1107b0937bdd3b7dcad9945387af352b6144d394806d2436db6fa6",
+    "bytes": 439
+  },
+  {
+    "name": "ic-search-line",
+    "object": "search",
+    "style": "line",
+    "file": "icons/ic-search-line.svg",
+    "usage": "全局搜索：检索会员、商机与文档",
+    "sha256": "28cba7378c6c6bbff9b219ffa0ae3a97b57b1a2d08d7379a3fae050a76fe560a",
+    "bytes": 322
+  },
+  {
+    "name": "ic-search-fill",
+    "object": "search",
+    "style": "fill",
+    "file": "icons/ic-search-fill.svg",
+    "usage": "全局搜索：检索会员、商机与文档",
+    "sha256": "decc22d99090c62e923148e0f22aa03b8ff54d781e84e32de416ea3643c84f32",
+    "bytes": 417
+  },
+  {
+    "name": "ic-filter-line",
+    "object": "filter",
+    "style": "line",
+    "file": "icons/ic-filter-line.svg",
+    "usage": "列表筛选：打开条件过滤面板",
+    "sha256": "76db28ba1a07f033919782dcf9277ba321547d76e3a1c0b1424010dcf19f2c17",
+    "bytes": 290
+  },
+  {
+    "name": "ic-filter-fill",
+    "object": "filter",
+    "style": "fill",
+    "file": "icons/ic-filter-fill.svg",
+    "usage": "列表筛选：打开条件过滤面板",
+    "sha256": "4d9941f5c3877593b7fce091becc698f6f3c9117654966582698762cc546f205",
+    "bytes": 207
+  },
+  {
+    "name": "ic-sort-line",
+    "object": "sort",
+    "style": "line",
+    "file": "icons/ic-sort-line.svg",
+    "usage": "列表排序：切换升序与降序",
+    "sha256": "3f174880d705dfc741d6a7479738227178f94869618a532747023ad272801128",
+    "bytes": 610
+  },
+  {
+    "name": "ic-sort-fill",
+    "object": "sort",
+    "style": "fill",
+    "file": "icons/ic-sort-fill.svg",
+    "usage": "列表排序：切换升序与降序",
+    "sha256": "4f79cd35edc887aa7ad81142bbc0a7db2799cc9b21204fdba0f2004c9f6b25a0",
+    "bytes": 596
+  },
+  {
+    "name": "ic-settings-line",
+    "object": "settings",
+    "style": "line",
+    "file": "icons/ic-settings-line.svg",
+    "usage": "个人与系统设置入口",
+    "sha256": "becd2ce4c7f0a244d40c866b93aa76cc795a3618beedfea940c1607c19ae8da9",
+    "bytes": 671
+  },
+  {
+    "name": "ic-settings-fill",
+    "object": "settings",
+    "style": "fill",
+    "file": "icons/ic-settings-fill.svg",
+    "usage": "个人与系统设置入口",
+    "sha256": "6fcbf4de98439339838cf631598cf271360e9661ba87032499f9400ac0634c48",
+    "bytes": 577
+  },
+  {
+    "name": "ic-notification-line",
+    "object": "notification",
+    "style": "line",
+    "file": "icons/ic-notification-line.svg",
+    "usage": "顶部通知铃：未读消息提醒",
+    "sha256": "1494f37f17e0fea290e0441ad2c88fdac4e4a6925df5a43755c1c569bcb95892",
+    "bytes": 687
+  },
+  {
+    "name": "ic-notification-fill",
+    "object": "notification",
+    "style": "fill",
+    "file": "icons/ic-notification-fill.svg",
+    "usage": "顶部通知铃：未读消息提醒",
+    "sha256": "1f1a0c6f9d01e245ffacd55c28bbb876f44157745e49c735aaa8987d6607cf6b",
+    "bytes": 381
+  },
+  {
+    "name": "ic-user-line",
+    "object": "user",
+    "style": "line",
+    "file": "icons/ic-user-line.svg",
+    "usage": "当前用户头像与个人菜单",
+    "sha256": "116fb59ab7945bf4390db95c82d9e5b943b3bec6b3ebf733f1db5d92cc190fb4",
+    "bytes": 332
+  },
+  {
+    "name": "ic-user-fill",
+    "object": "user",
+    "style": "fill",
+    "file": "icons/ic-user-fill.svg",
+    "usage": "当前用户头像与个人菜单",
+    "sha256": "d4afac1b02806d18b9c5427057ce008cd407f75803973ecbc39cd04376f52716",
+    "bytes": 287
+  },
+  {
+    "name": "ic-user-group-line",
+    "object": "user-group",
+    "style": "line",
+    "file": "icons/ic-user-group-line.svg",
+    "usage": "会员企业与用户组管理",
+    "sha256": "d81dd9e7f963004f1d77572d9d04223f3365571ee9aaf0b01a57428c59ac06e6",
+    "bytes": 575
+  },
+  {
+    "name": "ic-user-group-fill",
+    "object": "user-group",
+    "style": "fill",
+    "file": "icons/ic-user-group-fill.svg",
+    "usage": "会员企业与用户组管理",
+    "sha256": "d7c9d8a63c4bf303d1697ad788e7d32065dc222a515d48e5645da54db1119667",
+    "bytes": 543
+  },
+  {
+    "name": "ic-logout-line",
+    "object": "logout",
+    "style": "line",
+    "file": "icons/ic-logout-line.svg",
+    "usage": "退出登录",
+    "sha256": "7f4da879ef08353475b88438f9e9f83d10fdfd6d740d0c5acbf7edd44a1b0786",
+    "bytes": 518
+  },
+  {
+    "name": "ic-logout-fill",
+    "object": "logout",
+    "style": "fill",
+    "file": "icons/ic-logout-fill.svg",
+    "usage": "退出登录",
+    "sha256": "42633cd1459371cfb0f4cbb928d24b3fd7595fd3991381827991f27f5f879b99",
+    "bytes": 338
+  },
+  {
+    "name": "ic-add-line",
+    "object": "add",
+    "style": "line",
+    "file": "icons/ic-add-line.svg",
+    "usage": "新增：新建会员、联系人、项目",
+    "sha256": "1fb47d3a5e910af10deb6d9043d044ce7a0b8f1f175c8bf1786e3cb0daf739da",
+    "bytes": 436
+  },
+  {
+    "name": "ic-add-fill",
+    "object": "add",
+    "style": "fill",
+    "file": "icons/ic-add-fill.svg",
+    "usage": "新增：新建会员、联系人、项目",
+    "sha256": "168b362fa7994ea62d4a10c489d8817933c9ef84b1295a3d20c3132a881bf62b",
+    "bytes": 1208
+  },
+  {
+    "name": "ic-edit-line",
+    "object": "edit",
+    "style": "line",
+    "file": "icons/ic-edit-line.svg",
+    "usage": "编辑：修改当前记录",
+    "sha256": "39d56a33b3b20a1924a959b0f25f4eeee050e17d144b15e3c8f5f5120eefec19",
+    "bytes": 285
+  },
+  {
+    "name": "ic-edit-fill",
+    "object": "edit",
+    "style": "fill",
+    "file": "icons/ic-edit-fill.svg",
+    "usage": "编辑：修改当前记录",
+    "sha256": "32ab0293df2b223a2a80e40cb9d80c850b7f727f2e9c22c7efae122a57da21f8",
+    "bytes": 204
+  },
+  {
+    "name": "ic-delete-line",
+    "object": "delete",
+    "style": "line",
+    "file": "icons/ic-delete-line.svg",
+    "usage": "删除：移除记录（软删除）",
+    "sha256": "2684229dc3997d79fe8b93919946bbde24ffaed982d9d6e52d7d67f9e31a0f59",
+    "bytes": 963
+  },
+  {
+    "name": "ic-delete-fill",
+    "object": "delete",
+    "style": "fill",
+    "file": "icons/ic-delete-fill.svg",
+    "usage": "删除：移除记录（软删除）",
+    "sha256": "eba40bcef5853ca27184b799aa0a88a6d54eee226fba6d1562737b5ec8dc3abb",
+    "bytes": 1596
+  },
+  {
+    "name": "ic-copy-line",
+    "object": "copy",
+    "style": "line",
+    "file": "icons/ic-copy-line.svg",
+    "usage": "复制：复制链接或记录编号",
+    "sha256": "d610018c96e9e9464394660e40a6f8e25b47b26dc156667fc83b52f4bf838668",
+    "bytes": 385
+  },
+  {
+    "name": "ic-copy-fill",
+    "object": "copy",
+    "style": "fill",
+    "file": "icons/ic-copy-fill.svg",
+    "usage": "复制：复制链接或记录编号",
+    "sha256": "8f9ef02a521c96eb7fcc6ac86099b7f43f93dedc9d503cbe46f47600b7655ea5",
+    "bytes": 1143
+  },
+  {
+    "name": "ic-download-line",
+    "object": "download",
+    "style": "line",
+    "file": "icons/ic-download-line.svg",
+    "usage": "下载：导出单个附件",
+    "sha256": "af554a7128d589833ca8f2c447347191cf52c9f3c877c4ecf23b4de7a3557552",
+    "bytes": 683
+  },
+  {
+    "name": "ic-download-fill",
+    "object": "download",
+    "style": "fill",
+    "file": "icons/ic-download-fill.svg",
+    "usage": "下载：导出单个附件",
+    "sha256": "45245dedda61051063f4dd7660fb63658247d48abd52ec522cef98c28286975e",
+    "bytes": 676
+  },
+  {
+    "name": "ic-upload-line",
+    "object": "upload",
+    "style": "line",
+    "file": "icons/ic-upload-line.svg",
+    "usage": "上传：把文件附加到记录",
+    "sha256": "6e2c455197819bf16fb12862e8d157aa84fd627d1ddf38383cda59e747da20a4",
+    "bytes": 680
+  },
+  {
+    "name": "ic-upload-fill",
+    "object": "upload",
+    "style": "fill",
+    "file": "icons/ic-upload-fill.svg",
+    "usage": "上传：把文件附加到记录",
+    "sha256": "bbf9592e60049826dfc0769e9041bb9fb5034884563194b5775e42690bd7ed8d",
+    "bytes": 673
+  },
+  {
+    "name": "ic-import-line",
+    "object": "import",
+    "style": "line",
+    "file": "icons/ic-import-line.svg",
+    "usage": "批量导入：表格数据入库",
+    "sha256": "661be552efefa88cd12de41c6fcac34c6c8b0f9098197282a117ea1d18b45ddc",
+    "bytes": 687
+  },
+  {
+    "name": "ic-import-fill",
+    "object": "import",
+    "style": "fill",
+    "file": "icons/ic-import-fill.svg",
+    "usage": "批量导入：表格数据入库",
+    "sha256": "ff5c2a851709306528436fa0a0dc0ee707ba87e4a7dfc35d682a70ef41a5c668",
+    "bytes": 680
+  },
+  {
+    "name": "ic-export-line",
+    "object": "export",
+    "style": "line",
+    "file": "icons/ic-export-line.svg",
+    "usage": "批量导出：摊平表格数据",
+    "sha256": "2d8263eb38b9b0d58fdf75b40fe59cf856b60d9540d09b86c1b16d8106d31fea",
+    "bytes": 692
+  },
+  {
+    "name": "ic-export-fill",
+    "object": "export",
+    "style": "fill",
+    "file": "icons/ic-export-fill.svg",
+    "usage": "批量导出：摊平表格数据",
+    "sha256": "f4a636cbb57647439a03d6449199c6127aac96bc04b6c16605e6796699b92010",
+    "bytes": 675
+  },
+  {
+    "name": "ic-refresh-line",
+    "object": "refresh",
+    "style": "line",
+    "file": "icons/ic-refresh-line.svg",
+    "usage": "刷新：重新加载当前列表",
+    "sha256": "838257fa1c999360a265bca4f94a3b7581dc3df0aa378e380c44711bb76d2bee",
+    "bytes": 388
+  },
+  {
+    "name": "ic-refresh-fill",
+    "object": "refresh",
+    "style": "fill",
+    "file": "icons/ic-refresh-fill.svg",
+    "usage": "刷新：重新加载当前列表",
+    "sha256": "378373676abbd3e01511c34035d70f427f9946cec6d0cbd33ca736b7c4b6fc60",
+    "bytes": 307
+  },
+  {
+    "name": "ic-more-horizontal-line",
+    "object": "more-horizontal",
+    "style": "line",
+    "file": "icons/ic-more-horizontal-line.svg",
+    "usage": "横向更多操作",
+    "sha256": "df97b9fb41e428ef8659ec1b30388a4b84ca195e05c9a7927365ea6a90e3a88f",
+    "bytes": 403
+  },
+  {
+    "name": "ic-more-horizontal-fill",
+    "object": "more-horizontal",
+    "style": "fill",
+    "file": "icons/ic-more-horizontal-fill.svg",
+    "usage": "横向更多操作",
+    "sha256": "5fe425d6a54b3267a68d54949424836e611ea2ee57ca5a72a1c72f83e64acf94",
+    "bytes": 403
+  },
+  {
+    "name": "ic-more-vertical-line",
+    "object": "more-vertical",
+    "style": "line",
+    "file": "icons/ic-more-vertical-line.svg",
+    "usage": "纵向更多操作",
+    "sha256": "12c35e3a28aafcebbbad52fcf2b224264ed352f76b3c4a202a26555957de90b4",
+    "bytes": 415
+  },
+  {
+    "name": "ic-more-vertical-fill",
+    "object": "more-vertical",
+    "style": "fill",
+    "file": "icons/ic-more-vertical-fill.svg",
+    "usage": "纵向更多操作",
+    "sha256": "f8b320fda56225ee2bbaac400c5cbeb1ac508aee2558faa83382ae5727996ff8",
+    "bytes": 415
+  },
+  {
+    "name": "ic-close-line",
+    "object": "close",
+    "style": "line",
+    "file": "icons/ic-close-line.svg",
+    "usage": "关闭：撤销对话框或面板",
+    "sha256": "9446a7453f0240b82a92e82c9b0dc761fa055016ceea38cf59beef37c54c8de1",
+    "bytes": 321
+  },
+  {
+    "name": "ic-close-fill",
+    "object": "close",
+    "style": "fill",
+    "file": "icons/ic-close-fill.svg",
+    "usage": "关闭：撤销对话框或面板",
+    "sha256": "80e2e57f5e0cb602f8332bd8c6691e6a96788d36d4cb30ba48981eec5b3c4394",
+    "bytes": 331
+  },
+  {
+    "name": "ic-check-line",
+    "object": "check",
+    "style": "line",
+    "file": "icons/ic-check-line.svg",
+    "usage": "勾选：确认或标记完成",
+    "sha256": "7440370ba0bf49e154ebdbb27b88288fee44452f21e04865ea8bf751df4a3dbe",
+    "bytes": 263
+  },
+  {
+    "name": "ic-check-fill",
+    "object": "check",
+    "style": "fill",
+    "file": "icons/ic-check-fill.svg",
+    "usage": "勾选：确认或标记完成",
+    "sha256": "963b1cd308a02b563ff5b5f76d875a9044ec94d7b104d6a8165ee67d3853a5d6",
+    "bytes": 263
+  },
+  {
+    "name": "ic-warning-line",
+    "object": "warning",
+    "style": "line",
+    "file": "icons/ic-warning-line.svg",
+    "usage": "警告：风险提示与异常",
+    "sha256": "30b833e32aeb3fb9afd1eea5aeb8259596a920d2fc791682ec4935eb71073e10",
+    "bytes": 470
+  },
+  {
+    "name": "ic-warning-fill",
+    "object": "warning",
+    "style": "fill",
+    "file": "icons/ic-warning-fill.svg",
+    "usage": "警告：风险提示与异常",
+    "sha256": "37fbface651fc869977b15c13e02fea8877769ece3c92de99d4fcc39fefdd55d",
+    "bytes": 693
+  },
+  {
+    "name": "ic-info-line",
+    "object": "info",
+    "style": "line",
+    "file": "icons/ic-info-line.svg",
+    "usage": "信息：中性说明提示",
+    "sha256": "b4f093309ed75a0c2b40ebf1c22f7b418cd4e2a9157ca70f5950c87634b69aa0",
+    "bytes": 410
+  },
+  {
+    "name": "ic-info-fill",
+    "object": "info",
+    "style": "fill",
+    "file": "icons/ic-info-fill.svg",
+    "usage": "信息：中性说明提示",
+    "sha256": "487c2b6a0ef195766e39bcb7af9c15e35a358c1ce693549f62ca77c8212950fe",
+    "bytes": 728
+  },
+  {
+    "name": "ic-help-line",
+    "object": "help",
+    "style": "line",
+    "file": "icons/ic-help-line.svg",
+    "usage": "帮助：打开使用说明",
+    "sha256": "cf673a35cf688b8244577abeb72971fd3c9064f3652a87a414546cb513601a35",
+    "bytes": 541
+  },
+  {
+    "name": "ic-help-fill",
+    "object": "help",
+    "style": "fill",
+    "file": "icons/ic-help-fill.svg",
+    "usage": "帮助：打开使用说明",
+    "sha256": "1303e6377777789d94f437b6a1b34e7e151cc519dee95b9fe17cdd58c8b3b2bd",
+    "bytes": 1305
+  },
+  {
+    "name": "ic-link-line",
+    "object": "link",
+    "style": "line",
+    "file": "icons/ic-link-line.svg",
+    "usage": "链接：复制站内页面地址",
+    "sha256": "5f8380aa4333c27af880d77d230d81cf9b203891ae0fe14bb7a4e6e52dc93d91",
+    "bytes": 470
+  },
+  {
+    "name": "ic-link-fill",
+    "object": "link",
+    "style": "fill",
+    "file": "icons/ic-link-fill.svg",
+    "usage": "链接：复制站内页面地址",
+    "sha256": "2cd44c510af8b30797bbf92a01585fa7237904d895a4ba8f939eceb3a038abdb",
+    "bytes": 463
+  },
+  {
+    "name": "ic-external-link-line",
+    "object": "external-link",
+    "style": "line",
+    "file": "icons/ic-external-link-line.svg",
+    "usage": "外部链接：跳转站外或合作方",
+    "sha256": "e16c80e773013cd503fcd882239cbc50c33e91d996f659bb58e9a1895c39f94a",
+    "bytes": 560
+  },
+  {
+    "name": "ic-external-link-fill",
+    "object": "external-link",
+    "style": "fill",
+    "file": "icons/ic-external-link-fill.svg",
+    "usage": "外部链接：跳转站外或合作方",
+    "sha256": "605ba550fa394c60cb516e90bf7d71118883b85f038bbc2a7a2b7f338929540d",
+    "bytes": 362
+  },
+  {
+    "name": "ic-calendar-line",
+    "object": "calendar",
+    "style": "line",
+    "file": "icons/ic-calendar-line.svg",
+    "usage": "日历：选择预约与会面日期",
+    "sha256": "59ff500e9a00701d5cedaa10893016b5c56cea6714c83fdd8522ab78323bb20f",
+    "bytes": 543
+  },
+  {
+    "name": "ic-calendar-fill",
+    "object": "calendar",
+    "style": "fill",
+    "file": "icons/ic-calendar-fill.svg",
+    "usage": "日历：选择预约与会面日期",
+    "sha256": "434f6be01b2ebb7cbef83edc06e6bd9389461606925764c59a0f238f41b8b1ca",
+    "bytes": 816
+  },
+  {
+    "name": "ic-clock-line",
+    "object": "clock",
+    "style": "line",
+    "file": "icons/ic-clock-line.svg",
+    "usage": "时钟：时间与倒计时",
+    "sha256": "db27b3e8deb2b5c3ed95f3622d05978a9d8ed55837dd1669620bed977f5672c8",
+    "bytes": 419
+  },
+  {
+    "name": "ic-clock-fill",
+    "object": "clock",
+    "style": "fill",
+    "file": "icons/ic-clock-fill.svg",
+    "usage": "时钟：时间与倒计时",
+    "sha256": "466baa0830a83e006db53b74156e5021f374a7f596f7ac9296f06d97ea74a458",
+    "bytes": 491
+  },
+  {
+    "name": "ic-lock-line",
+    "object": "lock",
+    "style": "line",
+    "file": "icons/ic-lock-line.svg",
+    "usage": "锁定：权限控制与私有数据",
+    "sha256": "bb05a04b58931d96cdc887b00abcf4d9f5e696b6d045232ba7c43f5dedaf70e0",
+    "bytes": 464
+  },
+  {
+    "name": "ic-lock-fill",
+    "object": "lock",
+    "style": "fill",
+    "file": "icons/ic-lock-fill.svg",
+    "usage": "锁定：权限控制与私有数据",
+    "sha256": "87e1a91ddc3457ae47ce8f0bd5e054483a6f2c3eec39d080d059e4b539865dc6",
+    "bytes": 1234
+  }
+]

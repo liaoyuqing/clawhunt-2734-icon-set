@@ -1,0 +1,19 @@
+AC1 - 64 SVGs, file names correspond one to one with the manifest table
+manifest: 64 rows
+  ok    manifest rows == 64 (32 objects x 2 styles)
+  ok    distinct objects == 32
+  ok    every object has exactly the line and fill variant
+files on disk: 64, manifest rows: 64
+  ok    symmetric difference between icons/*.svg and the manifest table is empty
+  ok    symmetric difference between icons/*.svg and docs/icon-table.csv is empty
+  ok    no SVG outside icons/ (the delivered set is exactly 64 files)
+AC2 - viewBox 0 0 24 24 and currentColor, verified by text search
+  ok    viewBox == 0 0 24 24 in all 64 SVGs
+  ok    all fill/stroke values are currentColor or none (64 files)
+  ok    no hard-coded hex colour in any SVG
+  ok    no named colour keyword in any SVG
+  ok    largest file icons/ic-dashboard-fill.svg is 1873 bytes
+
+check_icons: 0 error(s)
+
+[check_icons] exit code 0

@@ -1,0 +1,14 @@
+component sets: 32
+  ok    component sets == 32
+  ok    component set names are unique
+  ok    all 32 icon objects appear as exactly one component set
+  ok    every component set has exactly 2 variants, named line and fill
+  ok    every variant points at an existing SVG
+  ok    every variant SVG declares viewBox="0 0 24 24"
+  ok    plugin payload equals the 64 delivered SVGs, byte for byte
+  ok    plugin creates components and combines each pair into a component set
+declared counts in library.json: {'objects': 32, 'variants_per_set': 2, 'components': 64}
+
+check_figma: 0 error(s)
+
+[check_figma] exit code 0

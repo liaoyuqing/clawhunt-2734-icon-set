@@ -1,0 +1,7 @@
+elements used: circle=7, path=170, rect=8, svg=64
+stroke widths: 1.75, 2.00, 2.40, 2.75, 2.90, 3.00, 3.10, 3.20
+thinnest stroke 1.75 units -> 1.167 px at 16 px (>= 1 px required)
+widest stroke 3.20 units -> 2.133 px at 16 px
+check_geometry: 0 error(s) across 64 files
+
+[check_geometry] exit code 0
