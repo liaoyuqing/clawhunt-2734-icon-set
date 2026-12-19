@@ -1,0 +1,1440 @@
+{
+  "schema": "clawhunt-figma-verify/1",
+  "plugin": "clawhunt-2734-icon-verifier",
+  "generatedAt": "2026-12-19T13:08:25.632Z",
+  "apiVersion": "1.0.0",
+  "pageCount": 1,
+  "pageNames": [
+    "图标组件"
+  ],
+  "iconPage": {
+    "name": "图标组件",
+    "topLevelTypes": {
+      "COMPONENT_SET": 32
+    },
+    "componentSetCount": 32,
+    "componentSetNames": [
+      "ic-home",
+      "ic-dashboard",
+      "ic-menu",
+      "ic-search",
+      "ic-filter",
+      "ic-sort",
+      "ic-settings",
+      "ic-notification",
+      "ic-user",
+      "ic-user-group",
+      "ic-logout",
+      "ic-add",
+      "ic-edit",
+      "ic-delete",
+      "ic-copy",
+      "ic-download",
+      "ic-upload",
+      "ic-import",
+      "ic-export",
+      "ic-refresh",
+      "ic-more-horizontal",
+      "ic-more-vertical",
+      "ic-close",
+      "ic-check",
+      "ic-warning",
+      "ic-info",
+      "ic-help",
+      "ic-link",
+      "ic-external-link",
+      "ic-calendar",
+      "ic-clock",
+      "ic-lock"
+    ],
+    "componentSets": [
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-home",
+        "description": "顶部导航：回到工作台首页。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 64,
+        "y": 72,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 3
+            },
+            "paintedShapes": 3
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 1
+            },
+            "paintedShapes": 1
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-dashboard",
+        "description": "侧边导航：指标与看板总览。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 240,
+        "y": 72,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 4
+            },
+            "paintedShapes": 4
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 4
+            },
+            "paintedShapes": 4
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-menu",
+        "description": "全局汉堡菜单：展开主导航。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 416,
+        "y": 72,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 3
+            },
+            "paintedShapes": 3
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 3
+            },
+            "paintedShapes": 3
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-search",
+        "description": "全局搜索：检索会员、商机与文档。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 592,
+        "y": 72,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 2
+            },
+            "paintedShapes": 2
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 2
+            },
+            "paintedShapes": 2
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-filter",
+        "description": "列表筛选：打开条件过滤面板。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 768,
+        "y": 72,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 1
+            },
+            "paintedShapes": 1
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 1
+            },
+            "paintedShapes": 1
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-sort",
+        "description": "列表排序：切换升序与降序。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 944,
+        "y": 72,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 4
+            },
+            "paintedShapes": 4
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 4
+            },
+            "paintedShapes": 4
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-settings",
+        "description": "个人与系统设置入口。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 1120,
+        "y": 72,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 2
+            },
+            "paintedShapes": 2
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 1
+            },
+            "paintedShapes": 1
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-notification",
+        "description": "顶部通知铃：未读消息提醒。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 1296,
+        "y": 72,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 5
+            },
+            "paintedShapes": 5
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 2
+            },
+            "paintedShapes": 2
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-user",
+        "description": "当前用户头像与个人菜单。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 64,
+        "y": 208,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 2
+            },
+            "paintedShapes": 2
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 2
+            },
+            "paintedShapes": 2
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-user-group",
+        "description": "会员企业与用户组管理。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 240,
+        "y": 208,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 4
+            },
+            "paintedShapes": 4
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 4
+            },
+            "paintedShapes": 4
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-logout",
+        "description": "退出登录。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 416,
+        "y": 208,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 3
+            },
+            "paintedShapes": 3
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 2
+            },
+            "paintedShapes": 2
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-add",
+        "description": "新增：新建会员、联系人、项目。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 592,
+        "y": 208,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 3
+            },
+            "paintedShapes": 3
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 3
+            },
+            "paintedShapes": 3
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-edit",
+        "description": "编辑：修改当前记录。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 768,
+        "y": 208,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 1
+            },
+            "paintedShapes": 1
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 1
+            },
+            "paintedShapes": 1
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-delete",
+        "description": "删除：移除记录（软删除）。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 944,
+        "y": 208,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 7
+            },
+            "paintedShapes": 7
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 3
+            },
+            "paintedShapes": 3
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-copy",
+        "description": "复制：复制链接或记录编号。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 1120,
+        "y": 208,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 2
+            },
+            "paintedShapes": 2
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 2
+            },
+            "paintedShapes": 2
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-download",
+        "description": "下载：导出单个附件。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 1296,
+        "y": 208,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 5
+            },
+            "paintedShapes": 5
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 5
+            },
+            "paintedShapes": 5
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-upload",
+        "description": "上传：把文件附加到记录。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 64,
+        "y": 344,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 5
+            },
+            "paintedShapes": 5
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 5
+            },
+            "paintedShapes": 5
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-import",
+        "description": "批量导入：表格数据入库。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 240,
+        "y": 344,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 5
+            },
+            "paintedShapes": 5
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 5
+            },
+            "paintedShapes": 5
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-export",
+        "description": "批量导出：摊平表格数据。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 416,
+        "y": 344,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 5
+            },
+            "paintedShapes": 5
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 5
+            },
+            "paintedShapes": 5
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-refresh",
+        "description": "刷新：重新加载当前列表。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 592,
+        "y": 344,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 2
+            },
+            "paintedShapes": 2
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 2
+            },
+            "paintedShapes": 2
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-more-horizontal",
+        "description": "横向更多操作。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 768,
+        "y": 344,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 3
+            },
+            "paintedShapes": 3
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 3
+            },
+            "paintedShapes": 3
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-more-vertical",
+        "description": "纵向更多操作。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 944,
+        "y": 344,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 3
+            },
+            "paintedShapes": 3
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 3
+            },
+            "paintedShapes": 3
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-close",
+        "description": "关闭：撤销对话框或面板。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 1120,
+        "y": 344,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 2
+            },
+            "paintedShapes": 2
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 2
+            },
+            "paintedShapes": 2
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-check",
+        "description": "勾选：确认或标记完成。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 1296,
+        "y": 344,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 1
+            },
+            "paintedShapes": 1
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 1
+            },
+            "paintedShapes": 1
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-warning",
+        "description": "警告：风险提示与异常。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 64,
+        "y": 480,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 3
+            },
+            "paintedShapes": 3
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 1
+            },
+            "paintedShapes": 1
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-info",
+        "description": "信息：中性说明提示。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 240,
+        "y": 480,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 3
+            },
+            "paintedShapes": 3
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 1
+            },
+            "paintedShapes": 1
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-help",
+        "description": "帮助：打开使用说明。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 416,
+        "y": 480,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 4
+            },
+            "paintedShapes": 4
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 1
+            },
+            "paintedShapes": 1
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-link",
+        "description": "链接：复制站内页面地址。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 592,
+        "y": 480,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 3
+            },
+            "paintedShapes": 3
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 3
+            },
+            "paintedShapes": 3
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-external-link",
+        "description": "外部链接：跳转站外或合作方。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 768,
+        "y": 480,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 3
+            },
+            "paintedShapes": 3
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 2
+            },
+            "paintedShapes": 2
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-calendar",
+        "description": "日历：选择预约与会面日期。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 944,
+        "y": 480,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 4
+            },
+            "paintedShapes": 4
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 3
+            },
+            "paintedShapes": 3
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-clock",
+        "description": "时钟：时间与倒计时。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 1120,
+        "y": 480,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 3
+            },
+            "paintedShapes": 3
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 3
+            },
+            "paintedShapes": 3
+          }
+        ]
+      },
+      {
+        "type": "COMPONENT_SET",
+        "name": "ic-lock",
+        "description": "锁定：权限控制与私有数据。变体属性 Style：Line（线性）/ Fill（面性）。",
+        "x": 1296,
+        "y": 480,
+        "width": 72,
+        "height": 24,
+        "variantGroupProperties": {
+          "Style": {
+            "values": [
+              "Line",
+              "Fill"
+            ]
+          }
+        },
+        "children": [
+          {
+            "type": "COMPONENT",
+            "name": "Style=Line",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 3
+            },
+            "paintedShapes": 3
+          },
+          {
+            "type": "COMPONENT",
+            "name": "Style=Fill",
+            "width": 24,
+            "height": 24,
+            "visible": true,
+            "descendantTypes": {
+              "FRAME": 1,
+              "VECTOR": 2
+            },
+            "paintedShapes": 2
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [],
+  "summary": {
+    "componentSets": 32,
+    "components": 64,
+    "variantProperty": "Style",
+    "variantValues": [
+      "Line",
+      "Fill"
+    ],
+    "pass": true
+  }
+}

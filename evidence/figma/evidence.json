@@ -1,0 +1,62 @@
+{
+  "schema": "clawhunt-figma-evidence/1",
+  "origin": "Produced by the delivery lead in Figma Desktop with the local plugins in figma/plugin and figma/verify; copied here byte-for-byte by tools/figma_evidence.py.",
+  "page": "图标组件",
+  "summary": {
+    "componentSets": 32,
+    "components": 64,
+    "variantProperty": "Style",
+    "variantValues": [
+      "Line",
+      "Fill"
+    ]
+  },
+  "fig": {
+    "sha256": "0b41e340650428f7175b6f648c20083d962fdc74a8df5544ee672659a5af6cac",
+    "bytes": 82048,
+    "container": "zip",
+    "file": "clawhunt-2734-icon-library.fig",
+    "container_entries": [
+      "canvas.fig",
+      "images/",
+      "meta.json",
+      "thumbnail.png"
+    ]
+  },
+  "report": {
+    "file": "figma-verify-report.json",
+    "sha256": "7b873261c93044df5b34d7294f61010d9d4697c327de1c712ca8fb7c17f70473",
+    "bytes": 35666,
+    "generatedAt": "2026-12-19T13:08:25.632Z",
+    "plugin": "clawhunt-2734-icon-verifier",
+    "apiVersion": "1.0.0"
+  },
+  "screenshots": [
+    {
+      "role": "page-overview",
+      "file": "figma-page-overview.png",
+      "sha256": "6725811603cd7a5eb0944a485fe6b64521a22eab28d26672b586d3f41b3a5f9f",
+      "bytes": 329261,
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "role": "assets-panel",
+      "file": "figma-assets-panel.png",
+      "sha256": "ad9120204dce78242c81e965ec81f7098c9aa7e5626c6fba49c7b10f55ff579c",
+      "bytes": 302104,
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "role": "variant-detail",
+      "file": "figma-variant-detail.png",
+      "sha256": "4e79e5220949c44d212352aaf70751487d4afc5b431d785cb11660890f718746",
+      "bytes": 322294,
+      "width": 2560,
+      "height": 1440
+    }
+  ],
+  "optional_screenshots": [],
+  "notes_file": "run-notes.txt"
+}

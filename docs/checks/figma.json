@@ -1,6 +1,42 @@
 {
+  "schema": "clawhunt-figma-library/2",
+  "page": "图标组件",
   "component_sets": 32,
   "expected_sets": 32,
+  "component_set_names": [
+    "ic-home",
+    "ic-dashboard",
+    "ic-menu",
+    "ic-search",
+    "ic-filter",
+    "ic-sort",
+    "ic-settings",
+    "ic-notification",
+    "ic-user",
+    "ic-user-group",
+    "ic-logout",
+    "ic-add",
+    "ic-edit",
+    "ic-delete",
+    "ic-copy",
+    "ic-download",
+    "ic-upload",
+    "ic-import",
+    "ic-export",
+    "ic-refresh",
+    "ic-more-horizontal",
+    "ic-more-vertical",
+    "ic-close",
+    "ic-check",
+    "ic-warning",
+    "ic-info",
+    "ic-help",
+    "ic-link",
+    "ic-external-link",
+    "ic-calendar",
+    "ic-clock",
+    "ic-lock"
+  ],
   "variants_per_set": [
     2
   ],
@@ -8,8 +44,28 @@
     "fill",
     "line"
   ],
+  "figma_variant_names": [
+    "Style=Fill",
+    "Style=Line"
+  ],
+  "variant_property": "Style",
+  "variant_values": [
+    "Line",
+    "Fill"
+  ],
   "components": 64,
   "plugin_matches_svg": true,
+  "manifests_ok": true,
+  "verifier_ok": true,
+  "builder_code_sha256": "d355fb737d7e40c8ccb90836e611058912128ef201362be8542c0ce8d03773dd",
+  "verifier_code_sha256": "ff6814cf89a70de437b2324384435aaf49754f30ba7310476219d23f07dbdc9e",
+  "counts": {
+    "pages": 1,
+    "objects": 32,
+    "component_sets": 32,
+    "variants_per_set": 2,
+    "components": 64
+  },
   "errors": [],
   "passed": true
 }

@@ -1,17 +1,41 @@
 {
-  "schema": "clawhunt-figma-library/1",
-  "note": "Editable component source for the 32 objects. One component set per object, one variant per style, variant names are exactly line and fill.",
+  "schema": "clawhunt-figma-library/2",
+  "note": "Editable component model for Figma Desktop. Page 「图标组件」 holds 32 component sets named ic-<object>; each set has one variant property Style with values Line and Fill. Actual creation is done by figma/plugin/code.js inside Figma; this file is the model the plugins and checks are derived from.",
   "grid": {
     "canvas": 24,
     "viewBox": "0 0 24 24"
   },
+  "page": {
+    "name": "图标组件"
+  },
+  "naming": {
+    "component_set": "ic-{object}",
+    "variant_property": "Style",
+    "variant_values": [
+      "Line",
+      "Fill"
+    ],
+    "variant_node_name": "{variant_property}={property_value}"
+  },
+  "layout": {
+    "columns": 8,
+    "rows": 4,
+    "margin_x": 64,
+    "margin_y": 72,
+    "cell_w": 176,
+    "cell_h": 136,
+    "variant_dx": 48
+  },
   "component_sets": [
     {
-      "component_set": "home",
+      "component_set": "ic-home",
+      "object": "home",
       "usage": "顶部导航：回到工作台首页",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-home-line.svg",
           "width": 24,
           "height": 24,
@@ -19,6 +43,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-home-fill.svg",
           "width": 24,
           "height": 24,
@@ -27,11 +53,14 @@
       ]
     },
     {
-      "component_set": "dashboard",
+      "component_set": "ic-dashboard",
+      "object": "dashboard",
       "usage": "侧边导航：指标与看板总览",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-dashboard-line.svg",
           "width": 24,
           "height": 24,
@@ -39,6 +68,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-dashboard-fill.svg",
           "width": 24,
           "height": 24,
@@ -47,11 +78,14 @@
       ]
     },
     {
-      "component_set": "menu",
+      "component_set": "ic-menu",
+      "object": "menu",
       "usage": "全局汉堡菜单：展开主导航",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-menu-line.svg",
           "width": 24,
           "height": 24,
@@ -59,6 +93,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-menu-fill.svg",
           "width": 24,
           "height": 24,
@@ -67,11 +103,14 @@
       ]
     },
     {
-      "component_set": "search",
+      "component_set": "ic-search",
+      "object": "search",
       "usage": "全局搜索：检索会员、商机与文档",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-search-line.svg",
           "width": 24,
           "height": 24,
@@ -79,6 +118,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-search-fill.svg",
           "width": 24,
           "height": 24,
@@ -87,11 +128,14 @@
       ]
     },
     {
-      "component_set": "filter",
+      "component_set": "ic-filter",
+      "object": "filter",
       "usage": "列表筛选：打开条件过滤面板",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-filter-line.svg",
           "width": 24,
           "height": 24,
@@ -99,6 +143,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-filter-fill.svg",
           "width": 24,
           "height": 24,
@@ -107,11 +153,14 @@
       ]
     },
     {
-      "component_set": "sort",
+      "component_set": "ic-sort",
+      "object": "sort",
       "usage": "列表排序：切换升序与降序",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-sort-line.svg",
           "width": 24,
           "height": 24,
@@ -119,6 +168,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-sort-fill.svg",
           "width": 24,
           "height": 24,
@@ -127,11 +178,14 @@
       ]
     },
     {
-      "component_set": "settings",
+      "component_set": "ic-settings",
+      "object": "settings",
       "usage": "个人与系统设置入口",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-settings-line.svg",
           "width": 24,
           "height": 24,
@@ -139,6 +193,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-settings-fill.svg",
           "width": 24,
           "height": 24,
@@ -147,11 +203,14 @@
       ]
     },
     {
-      "component_set": "notification",
+      "component_set": "ic-notification",
+      "object": "notification",
       "usage": "顶部通知铃：未读消息提醒",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-notification-line.svg",
           "width": 24,
           "height": 24,
@@ -159,6 +218,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-notification-fill.svg",
           "width": 24,
           "height": 24,
@@ -167,11 +228,14 @@
       ]
     },
     {
-      "component_set": "user",
+      "component_set": "ic-user",
+      "object": "user",
       "usage": "当前用户头像与个人菜单",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-user-line.svg",
           "width": 24,
           "height": 24,
@@ -179,6 +243,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-user-fill.svg",
           "width": 24,
           "height": 24,
@@ -187,11 +253,14 @@
       ]
     },
     {
-      "component_set": "user-group",
+      "component_set": "ic-user-group",
+      "object": "user-group",
       "usage": "会员企业与用户组管理",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-user-group-line.svg",
           "width": 24,
           "height": 24,
@@ -199,6 +268,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-user-group-fill.svg",
           "width": 24,
           "height": 24,
@@ -207,11 +278,14 @@
       ]
     },
     {
-      "component_set": "logout",
+      "component_set": "ic-logout",
+      "object": "logout",
       "usage": "退出登录",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-logout-line.svg",
           "width": 24,
           "height": 24,
@@ -219,6 +293,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-logout-fill.svg",
           "width": 24,
           "height": 24,
@@ -227,11 +303,14 @@
       ]
     },
     {
-      "component_set": "add",
+      "component_set": "ic-add",
+      "object": "add",
       "usage": "新增：新建会员、联系人、项目",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-add-line.svg",
           "width": 24,
           "height": 24,
@@ -239,6 +318,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-add-fill.svg",
           "width": 24,
           "height": 24,
@@ -247,11 +328,14 @@
       ]
     },
     {
-      "component_set": "edit",
+      "component_set": "ic-edit",
+      "object": "edit",
       "usage": "编辑：修改当前记录",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-edit-line.svg",
           "width": 24,
           "height": 24,
@@ -259,6 +343,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-edit-fill.svg",
           "width": 24,
           "height": 24,
@@ -267,11 +353,14 @@
       ]
     },
     {
-      "component_set": "delete",
+      "component_set": "ic-delete",
+      "object": "delete",
       "usage": "删除：移除记录（软删除）",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-delete-line.svg",
           "width": 24,
           "height": 24,
@@ -279,6 +368,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-delete-fill.svg",
           "width": 24,
           "height": 24,
@@ -287,11 +378,14 @@
       ]
     },
     {
-      "component_set": "copy",
+      "component_set": "ic-copy",
+      "object": "copy",
       "usage": "复制：复制链接或记录编号",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-copy-line.svg",
           "width": 24,
           "height": 24,
@@ -299,6 +393,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-copy-fill.svg",
           "width": 24,
           "height": 24,
@@ -307,11 +403,14 @@
       ]
     },
     {
-      "component_set": "download",
+      "component_set": "ic-download",
+      "object": "download",
       "usage": "下载：导出单个附件",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-download-line.svg",
           "width": 24,
           "height": 24,
@@ -319,6 +418,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-download-fill.svg",
           "width": 24,
           "height": 24,
@@ -327,11 +428,14 @@
       ]
     },
     {
-      "component_set": "upload",
+      "component_set": "ic-upload",
+      "object": "upload",
       "usage": "上传：把文件附加到记录",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-upload-line.svg",
           "width": 24,
           "height": 24,
@@ -339,6 +443,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-upload-fill.svg",
           "width": 24,
           "height": 24,
@@ -347,11 +453,14 @@
       ]
     },
     {
-      "component_set": "import",
+      "component_set": "ic-import",
+      "object": "import",
       "usage": "批量导入：表格数据入库",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-import-line.svg",
           "width": 24,
           "height": 24,
@@ -359,6 +468,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-import-fill.svg",
           "width": 24,
           "height": 24,
@@ -367,11 +478,14 @@
       ]
     },
     {
-      "component_set": "export",
+      "component_set": "ic-export",
+      "object": "export",
       "usage": "批量导出：摊平表格数据",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-export-line.svg",
           "width": 24,
           "height": 24,
@@ -379,6 +493,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-export-fill.svg",
           "width": 24,
           "height": 24,
@@ -387,11 +503,14 @@
       ]
     },
     {
-      "component_set": "refresh",
+      "component_set": "ic-refresh",
+      "object": "refresh",
       "usage": "刷新：重新加载当前列表",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-refresh-line.svg",
           "width": 24,
           "height": 24,
@@ -399,6 +518,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-refresh-fill.svg",
           "width": 24,
           "height": 24,
@@ -407,11 +528,14 @@
       ]
     },
     {
-      "component_set": "more-horizontal",
+      "component_set": "ic-more-horizontal",
+      "object": "more-horizontal",
       "usage": "横向更多操作",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-more-horizontal-line.svg",
           "width": 24,
           "height": 24,
@@ -419,6 +543,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-more-horizontal-fill.svg",
           "width": 24,
           "height": 24,
@@ -427,11 +553,14 @@
       ]
     },
     {
-      "component_set": "more-vertical",
+      "component_set": "ic-more-vertical",
+      "object": "more-vertical",
       "usage": "纵向更多操作",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-more-vertical-line.svg",
           "width": 24,
           "height": 24,
@@ -439,6 +568,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-more-vertical-fill.svg",
           "width": 24,
           "height": 24,
@@ -447,11 +578,14 @@
       ]
     },
     {
-      "component_set": "close",
+      "component_set": "ic-close",
+      "object": "close",
       "usage": "关闭：撤销对话框或面板",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-close-line.svg",
           "width": 24,
           "height": 24,
@@ -459,6 +593,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-close-fill.svg",
           "width": 24,
           "height": 24,
@@ -467,11 +603,14 @@
       ]
     },
     {
-      "component_set": "check",
+      "component_set": "ic-check",
+      "object": "check",
       "usage": "勾选：确认或标记完成",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-check-line.svg",
           "width": 24,
           "height": 24,
@@ -479,6 +618,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-check-fill.svg",
           "width": 24,
           "height": 24,
@@ -487,11 +628,14 @@
       ]
     },
     {
-      "component_set": "warning",
+      "component_set": "ic-warning",
+      "object": "warning",
       "usage": "警告：风险提示与异常",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-warning-line.svg",
           "width": 24,
           "height": 24,
@@ -499,6 +643,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-warning-fill.svg",
           "width": 24,
           "height": 24,
@@ -507,11 +653,14 @@
       ]
     },
     {
-      "component_set": "info",
+      "component_set": "ic-info",
+      "object": "info",
       "usage": "信息：中性说明提示",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-info-line.svg",
           "width": 24,
           "height": 24,
@@ -519,6 +668,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-info-fill.svg",
           "width": 24,
           "height": 24,
@@ -527,11 +678,14 @@
       ]
     },
     {
-      "component_set": "help",
+      "component_set": "ic-help",
+      "object": "help",
       "usage": "帮助：打开使用说明",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-help-line.svg",
           "width": 24,
           "height": 24,
@@ -539,6 +693,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-help-fill.svg",
           "width": 24,
           "height": 24,
@@ -547,11 +703,14 @@
       ]
     },
     {
-      "component_set": "link",
+      "component_set": "ic-link",
+      "object": "link",
       "usage": "链接：复制站内页面地址",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-link-line.svg",
           "width": 24,
           "height": 24,
@@ -559,6 +718,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-link-fill.svg",
           "width": 24,
           "height": 24,
@@ -567,11 +728,14 @@
       ]
     },
     {
-      "component_set": "external-link",
+      "component_set": "ic-external-link",
+      "object": "external-link",
       "usage": "外部链接：跳转站外或合作方",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-external-link-line.svg",
           "width": 24,
           "height": 24,
@@ -579,6 +743,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-external-link-fill.svg",
           "width": 24,
           "height": 24,
@@ -587,11 +753,14 @@
       ]
     },
     {
-      "component_set": "calendar",
+      "component_set": "ic-calendar",
+      "object": "calendar",
       "usage": "日历：选择预约与会面日期",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-calendar-line.svg",
           "width": 24,
           "height": 24,
@@ -599,6 +768,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-calendar-fill.svg",
           "width": 24,
           "height": 24,
@@ -607,11 +778,14 @@
       ]
     },
     {
-      "component_set": "clock",
+      "component_set": "ic-clock",
+      "object": "clock",
       "usage": "时钟：时间与倒计时",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-clock-line.svg",
           "width": 24,
           "height": 24,
@@ -619,6 +793,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-clock-fill.svg",
           "width": 24,
           "height": 24,
@@ -627,11 +803,14 @@
       ]
     },
     {
-      "component_set": "lock",
+      "component_set": "ic-lock",
+      "object": "lock",
       "usage": "锁定：权限控制与私有数据",
       "variants": [
         {
           "name": "line",
+          "figma_name": "Style=Line",
+          "property_value": "Line",
           "file": "icons/ic-lock-line.svg",
           "width": 24,
           "height": 24,
@@ -639,6 +818,8 @@
         },
         {
           "name": "fill",
+          "figma_name": "Style=Fill",
+          "property_value": "Fill",
           "file": "icons/ic-lock-fill.svg",
           "width": 24,
           "height": 24,
@@ -648,7 +829,9 @@
     }
   ],
   "counts": {
+    "pages": 1,
     "objects": 32,
+    "component_sets": 32,
     "variants_per_set": 2,
     "components": 64
   }

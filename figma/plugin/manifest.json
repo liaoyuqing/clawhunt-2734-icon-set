@@ -1,11 +1,12 @@
 {
-  "name": "clawhunt-2734-icon-set",
-  "id": "clawhunt-2734-icon-set-builder",
+  "name": "clawhunt-2734-icon-builder",
+  "id": "2734000000000000001",
   "api": "1.0.0",
   "main": "code.js",
   "editorType": [
     "figma"
   ],
+  "documentAccess": "dynamic-page",
   "networkAccess": {
     "allowedDomains": [
       "none"

@@ -1,13 +1,23 @@
 component sets: 32
+  ok    library schema == clawhunt-figma-library/2
+  ok    page name == 图标组件
   ok    component sets == 32
   ok    component set names are unique
+  ok    every component set is named ic-<object> (e.g. ic-home) and has a usage description
   ok    all 32 icon objects appear as exactly one component set
-  ok    every component set has exactly 2 variants, named line and fill
-  ok    every variant points at an existing SVG
-  ok    every variant SVG declares viewBox="0 0 24 24"
-  ok    plugin payload equals the 64 delivered SVGs, byte for byte
-  ok    plugin creates components and combines each pair into a component set
-declared counts in library.json: {'objects': 32, 'variants_per_set': 2, 'components': 64}
+  ok    every component set has exactly 2 variants: line -> Style=Line, fill -> Style=Fill
+  ok    every variant points at its ic-<object>-<style>.svg file
+  ok    every variant SVG declares viewBox="0 0 24 24" and is modelled at 24x24
+  ok    every variant SVG keeps currentColor (source files untouched)
+  ok    library naming: variant property Style, values Line and Fill
+  ok    declared counts == 1 page / 32 objects / 32 component sets / 2 variants per set / 64 components
+  ok    builder payload equals the 64 delivered SVGs, byte for byte (currentColor preserved in payload)
+  ok    builder creates a Component per variant, names Style=Line/Style=Fill on combine, and builds ic-<object> sets
+  ok    local manifests: builder (code.js) and verifier (code.js + ui.html), editorType figma, dynamic-page, no network
+  ok    verifier plugin embeds the same 32 expected sets and only reads the document (showUI report + copy JSON)
+declared counts in library.json: {'pages': 1, 'objects': 32, 'component_sets': 32, 'variants_per_set': 2, 'components': 64}
+builder code sha256: d355fb737d7e40c8ccb90836e611058912128ef201362be8542c0ce8d03773dd
+verifier code sha256: ff6814cf89a70de437b2324384435aaf49754f30ba7310476219d23f07dbdc9e
 
 check_figma: 0 error(s)
 

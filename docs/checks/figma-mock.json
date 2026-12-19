@@ -1,0 +1,108 @@
+{
+  "schema": "clawhunt-figma-mock/1",
+  "cases": [
+    {
+      "name": "model-and-manifests",
+      "passed": true,
+      "detail": "library/model/manifest/SVG payload parity"
+    },
+    {
+      "name": "builder-on-new-empty-page",
+      "passed": true,
+      "detail": "empty Page 1 reused/renamed; 32 sets / 64 components; verifier PASS"
+    },
+    {
+      "name": "builder-preserves-existing-content-page",
+      "passed": true,
+      "detail": "existing page preserved; new 图标组件 page created and made current"
+    },
+    {
+      "name": "builder-repeat-run-guard",
+      "passed": true,
+      "detail": "second run on populated 图标组件 page stops with error and changes nothing"
+    },
+    {
+      "name": "verifier-reports-missing-variant",
+      "passed": true,
+      "detail": "verifier reports ic-home missing Style=Fill and pass=false"
+    }
+  ],
+  "model": {
+    "schema": "clawhunt-figma-library/2",
+    "page": "图标组件",
+    "component_sets": 32,
+    "variants_per_set": 2,
+    "components": 64,
+    "builder_code_bytes": 47244,
+    "builder_code_sha256": "d355fb737d7e40c8ccb90836e611058912128ef201362be8542c0ce8d03773dd",
+    "verifier_code_sha256": "ff6814cf89a70de437b2324384435aaf49754f30ba7310476219d23f07dbdc9e",
+    "svg_files": 64,
+    "builder_payload_matches_svgs": true
+  },
+  "observed": {
+    "schema": "clawhunt-figma-verify/1",
+    "plugin": "clawhunt-2734-icon-verifier",
+    "apiVersion": "1.0.0",
+    "pageCount": 1,
+    "pageNames": [
+      "图标组件"
+    ],
+    "iconPage": {
+      "name": "图标组件",
+      "topLevelTypes": {
+        "COMPONENT_SET": 32
+      },
+      "componentSetCount": 32,
+      "componentSetNames": [
+        "ic-home",
+        "ic-dashboard",
+        "ic-menu",
+        "ic-search",
+        "ic-filter",
+        "ic-sort",
+        "ic-settings",
+        "ic-notification",
+        "ic-user",
+        "ic-user-group",
+        "ic-logout",
+        "ic-add",
+        "ic-edit",
+        "ic-delete",
+        "ic-copy",
+        "ic-download",
+        "ic-upload",
+        "ic-import",
+        "ic-export",
+        "ic-refresh",
+        "ic-more-horizontal",
+        "ic-more-vertical",
+        "ic-close",
+        "ic-check",
+        "ic-warning",
+        "ic-info",
+        "ic-help",
+        "ic-link",
+        "ic-external-link",
+        "ic-calendar",
+        "ic-clock",
+        "ic-lock"
+      ]
+    },
+    "summary": {
+      "componentSets": 32,
+      "components": 64,
+      "variantProperty": "Style",
+      "variantValues": [
+        "Line",
+        "Fill"
+      ],
+      "pass": true
+    },
+    "issues": []
+  },
+  "passed": true,
+  "summary": {
+    "cases": 5,
+    "passed": 5
+  }
+}

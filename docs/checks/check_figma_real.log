@@ -1,0 +1,12 @@
+  ok    .fig clawhunt-2734-icon-library.fig: 82048 bytes, container zip, sha256 matches
+        container entries: canvas.fig, images/, meta.json, thumbnail.png
+  ok    verifier report: page 图标组件; 32 component sets; 64 components; Style = Line | Fill; no issues
+        generatedAt 2026-12-19T13:08:25.632Z; all 32 sets carry their usage description
+        pageCount=1 pageNames=['图标组件'] topLevelTypes={'COMPONENT_SET': 32}
+  ok    screenshot page-overview  figma-page-overview.png: 2560x1440, 329261 bytes, sha256 matches
+  ok    screenshot assets-panel   figma-assets-panel.png: 2560x1440, 302104 bytes, sha256 matches
+  ok    screenshot variant-detail figma-variant-detail.png: 2560x1440, 322294 bytes, sha256 matches
+
+check_figma_real: 0 error(s) - real Figma Desktop evidence present and consistent with the model
+
+[check_figma_real] exit code 0

@@ -1,0 +1,12 @@
+  ok    model-and-manifests - library/model/manifest/SVG payload parity
+  ok    builder-on-new-empty-page - empty Page 1 reused/renamed; 32 sets / 64 components; verifier PASS
+  ok    builder-preserves-existing-content-page - existing page preserved; new 图标组件 page created and made current
+  ok    builder-repeat-run-guard - second run on populated 图标组件 page stops with error and changes nothing
+  ok    verifier-reports-missing-variant - verifier reports ic-home missing Style=Fill and pass=false
+
+model: 图标组件: 32 component sets / 64 components (Style=Line|Fill)
+mock verifier report (deterministic fields): {"pageCount":1,"pageNames":["图标组件"],"topLevelTypes":{"COMPONENT_SET":32},"summary":{"componentSets":32,"components":64,"variantProperty":"Style","variantValues":["Line","Fill"],"pass":true}}
+figma_mock: 5/5 cases passed
+NOTE: mock exercises generated code against an in-memory API; real Figma evidence is checked separately by tools/check_figma_real.py.
+
+[figma_mock] exit code 0
