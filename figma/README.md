@@ -26,8 +26,8 @@
 | `figma/verify/code.js`、`ui.html` | 生成物：读取当前 Figma 文档，弹出 JSON 报告并一键复制 |
 | `tools/figma_templates/` | 上述插件的源模板（`builder.js`、`verify.js`、`verify_ui.html`、`README.md`） |
 | `tools/figma_mock.mjs` | 无依赖 Node 校验：把生成后的 `figma/plugin/code.js` 原样放进内存 Figma API mock 执行并断言结构 |
-| `tools/figma_evidence.py` | 把交付方回传的真实证据从 `figma-real/` 校验后收进 `evidence/figma/` 并写证据清单 |
-| `tools/check_figma_real.py` | 证据校验：校验 `.fig`、PNG、真实校验报告与模型/哈希一致（无证据时 SKIP） |
+| `tools/figma_evidence.py` | 把交付方回传的真实证据从 `figma-real/` 校验后收进 `evidence/figma/` 并写证据清单；公开版 `run-notes.txt` 在发布副本上脱敏本机路径/用户名/内部工作目录与操作侧标识，原始 `notes.txt` 不修改、不入库 |
+| `tools/check_figma_real.py` | 证据校验：校验 `.fig`、PNG、真实校验报告与模型/哈希一致，并校验公开 `run-notes.txt` 的脱敏副本哈希/字节数与泄漏扫描（无证据时 SKIP） |
 
 当前 `evidence/figma/` 已收入真实证据，`check_figma_real` 为 PASS；仅当证据缺失时该脚本才返回 SKIP。
 
@@ -65,7 +65,7 @@
 
 ## 4. 回传给返修子代理（`figma-real/` 目录）
 
-目录：`E:\AI接单\Clawhunt\delivery\work\2734\figma-real\`（在工作目录根下，不在 repo 内）。
+目录：交付工作目录下的 `figma-real/`（与仓库目录 `repo/` 同级，不在 repo 内、不入公开树）。
 
 | 文件 | 必需 | 说明 |
 | --- | --- | --- |
@@ -74,7 +74,7 @@
 | `figma-page-overview.png` | 是 | 页面全览截图 |
 | `figma-assets-panel.png` | 是 | 组件/资源面板截图（买方要求） |
 | `figma-variant-detail.png` | 是 | 单个组件集的 Style=Line/Fill 变体细节 |
-| `notes.txt` | 建议 | Figma 桌面版版本、实际菜单名称、构建成功提示原文、重开 `.fig` 验证情况、任何异常 |
+| `notes.txt` | 建议 | Figma 桌面版版本、实际菜单名称、构建成功提示原文、重开 `.fig` 验证情况、任何异常；回传原件保留不动，入库时由 `tools/figma_evidence.py` 生成脱敏公开副本 `evidence/figma/run-notes.txt`（`evidence.json` 记录公开副本哈希与来源哈希） |
 
 另请用消息回传：`.fig` 与各截图的 SHA-256（由 `Get-FileHash -Algorithm SHA256` 或 `sha256sum` 得到）、文件字节数、实际运行观察（成功提示原文、校验插件 PASS/FAIL、是否重开 `.fig` 后复验）。子代理不会伪造、补画或提前声称已完成。
 

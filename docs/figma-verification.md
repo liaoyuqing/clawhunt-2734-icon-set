@@ -58,7 +58,7 @@
 
 ## 4. 原始产物与哈希清单
 
-`python tools/figma_evidence.py ingest --from <figma-real 目录>` 校验通过后，把以下原件按字节复制进 `evidence/figma/` 并把 SHA-256、字节数、PNG 尺寸写入 `evidence/figma/evidence.json`。`notes.txt` 按工具设计只做换行规范化，另存为 `evidence/figma/run-notes.txt`。收入后的 `.fig`、报告与三张截图经 `Get-FileHash -Algorithm SHA256` 对照，与回传原件哈希一致。
+`python tools/figma_evidence.py ingest --from <figma-real 目录>` 校验通过后，把 `.fig`、校验报告与三张截图按字节复制进 `evidence/figma/`，并把 SHA-256、字节数、PNG 尺寸写入 `evidence/figma/evidence.json`。`notes.txt` 是操作侧运行备注，原件留在回传目录、不修改、不入公开树；工具只在写入公开副本 `evidence/figma/run-notes.txt` 时解码、规范化换行为 LF 并脱敏：工作站上的 Figma 安装路径与用户名、内部仓库绝对路径、内部临时辅助插件路径、操作侧角色与其他工单号，改写为中性的 Windows 工作站/操作方描述、仓库相对路径 `figma/.../manifest.json` 或“仓库外的临时辅助插件”等（见 `tools/figma_evidence.py` 的 `sanitize_notes`）。实质运行事实、日期与时间、字节数与报告字段保持不变。`evidence.json` 的 `notes` 对象记录公开副本哈希/字节（`sanitized: true`）及来源原件哈希/字节；`check_figma_real.py` 核对副本哈希/字节并扫描本机路径、用户名等泄漏模式。收入后的 `.fig`、报告与三张截图经 `Get-FileHash -Algorithm SHA256` 对照，与回传原件哈希一致。
 
 | 文件（`evidence/figma/`） | 字节 | SHA-256 |
 | --- | --- | --- |
@@ -67,7 +67,9 @@
 | `figma-page-overview.png` | 329261 | `6725811603cd7a5eb0944a485fe6b64521a22eab28d26672b586d3f41b3a5f9f` |
 | `figma-assets-panel.png` | 302104 | `ad9120204dce78242c81e965ec81f7098c9aa7e5626c6fba49c7b10f55ff579c` |
 | `figma-variant-detail.png` | 322294 | `4e79e5220949c44d212352aaf70751487d4afc5b431d785cb11660890f718746` |
-| `run-notes.txt` | 2074 | `e7c674175040cb11cbf671115f112a4c2a7ed37c164721a615efe7e0a7612bed` |
+| `run-notes.txt`（脱敏公开副本） | 1975 | `4fd87df305fd37235971247adb0624b784dcb0e66482ab7001591c101fa43ced` |
+
+`notes.txt` 原件（在回传目录 `figma-real/`，不在公开树、未改动）：2074 字节，SHA-256 `e7c674175040cb11cbf671115f112a4c2a7ed37c164721a615efe7e0a7612bed`。公开副本的 1975 字节与 `4fd8…3ced` 哈希、来源原件 2074 字节与 `e7c6…2bed` 哈希都记录在 `evidence.json` 的 `notes` 对象中。
 
 ## 5. 实跑校验输出
 
@@ -84,7 +86,7 @@ ingested real Figma evidence into evidence/figma/
   screenshot variant-detail figma-variant-detail.png  2560x1440  322294 bytes  sha256 4e79e5220949c44d212352aaf70751487d4afc5b431d785cb11660890f718746
   report generatedAt: 2026-12-19T13:08:25.632Z
   report sha256: 7b873261c93044df5b34d7294f61010d9d4697c327de1c712ca8fb7c17f70473
-  notes: run-notes.txt
+  notes (sanitized public copy): run-notes.txt, 1975 bytes, sha256 4fd87df305fd37235971247adb0624b784dcb0e66482ab7001591c101fa43ced
 wrote evidence/figma/evidence.json
 exit code 0
 ```
@@ -113,6 +115,7 @@ exit code 0
   ok    screenshot page-overview  figma-page-overview.png: 2560x1440, 329261 bytes, sha256 matches
   ok    screenshot assets-panel   figma-assets-panel.png: 2560x1440, 302104 bytes, sha256 matches
   ok    screenshot variant-detail figma-variant-detail.png: 2560x1440, 322294 bytes, sha256 matches
+  ok    notes run-notes.txt: 1975 bytes, sha256 matches, sanitized public copy (no local paths or operator ids)
 
 check_figma_real: 0 error(s) - real Figma Desktop evidence present and consistent with the model
 
@@ -125,8 +128,8 @@ check_figma_real: 0 error(s) - real Figma Desktop evidence present and consisten
 
 - 看真实产物：在仓库中打开 `evidence/figma/clawhunt-2734-icon-library.fig` 并下载，在 Figma Desktop 中用 `File → Open file…` 打开本地副本；三张 PNG 可直接查看；报告 JSON 可直接阅读或重新跑下面的命令。
 - 不开 Figma 的机器校验：克隆公开仓库后运行 `python tools/run_checks.py`；它只依赖 Python 3.11（`check_overview.py` 需要 Pillow、numpy）与 Node.js（mock），`check_figma_real.py` 只用标准库。公开仓库已包含 `evidence/figma/`，不需要原始回传目录。
-- 单独重验真实证据：`python tools/check_figma_real.py`，或 `python tools/figma_evidence.py check`；两者只在 `.fig`、报告、三张截图、哈希与模型全部相符时退出 0。
-- 只在拿到新的原始回传目录、需要重新接入时才运行 `python tools/figma_evidence.py ingest --from <figma-real 目录>`；它会用回传原件覆盖 `evidence/figma/` 并重写哈希清单。
+- 单独重验真实证据：`python tools/check_figma_real.py`，或 `python tools/figma_evidence.py check`；两者只在 `.fig`、报告、三张截图、公开 `run-notes.txt` 脱敏副本的哈希/字节/泄漏扫描与模型全部相符时退出 0。
+- 只在拿到新的原始回传目录、需要重新接入时才运行 `python tools/figma_evidence.py ingest --from <figma-real 目录>`；它会用回传原件覆盖 `evidence/figma/` 的 `.fig`、报告与截图，并重新生成脱敏公开副本 `run-notes.txt` 与哈希清单；不会修改回传目录里的 `notes.txt`。
 
 ## 7. 证据边界
 

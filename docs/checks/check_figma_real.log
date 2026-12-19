@@ -6,6 +6,7 @@
   ok    screenshot page-overview  figma-page-overview.png: 2560x1440, 329261 bytes, sha256 matches
   ok    screenshot assets-panel   figma-assets-panel.png: 2560x1440, 302104 bytes, sha256 matches
   ok    screenshot variant-detail figma-variant-detail.png: 2560x1440, 322294 bytes, sha256 matches
+  ok    notes run-notes.txt: 1975 bytes, sha256 matches, sanitized public copy (no local paths or operator ids)
 
 check_figma_real: 0 error(s) - real Figma Desktop evidence present and consistent with the model
 

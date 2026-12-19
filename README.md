@@ -30,7 +30,7 @@
 | `evidence/figma/figma-variant-detail.png` | 真实 Figma 单个组件集 `Style=Line/Fill` 变体细节截图 |
 | `evidence/figma/figma-verify-report.json` | 在 Figma 内运行校验插件从文档读出的原始报告 |
 | `evidence/figma/evidence.json` | 真实证据的 SHA-256 / 字节数 / 尺寸清单 |
-| `evidence/figma/run-notes.txt` | 真实运行备注（由 `tools/figma_evidence.py` 从回传的 `notes.txt` 转存，仅做换行规范化） |
+| `evidence/figma/run-notes.txt` | 公开版真实运行备注：由 `tools/figma_evidence.py` 从回传的 `notes.txt` 解码、规范化换行并**脱敏**（本机路径、用户名、内部工作目录/临时插件路径、操作侧角色与其他工单号改为中性描述或仓库相对路径）；原始 `notes.txt` 不改动、不入公开树。1975 字节，哈希见 `evidence.json` |
 | `docs/figma-verification.md` | AC3 真实 Figma 运行记录、报告摘要与证据校验结果 |
 | `spec/icon-spec.json` | 24 px 网格、线宽、圆角、留白、着色的绘制规范 |
 | `tools/` | 生成器、静态检查、Figma API mock、真实证据校验脚本 |

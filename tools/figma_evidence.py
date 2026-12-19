@@ -25,6 +25,7 @@ import hashlib
 import io
 import json
 import os
+import re
 import shutil
 import struct
 import sys
@@ -290,6 +291,51 @@ def decode_notes(data):
     return None
 
 
+# Public run-notes.txt is a derived copy. These substitutions only touch the copy written to
+# evidence/figma/run-notes.txt; the handoff notes.txt is read once and never rewritten.
+NOTES_SANITIZE_RULES = [
+    # Figma Desktop 126.12.8 (installed at <drive>:\Users\<name>\...\Figma\app-126.12.8)
+    (re.compile(r"Figma Desktop (\d+(?:\.\d+)*) \(installed at [A-Za-z]:[^)]*\)"),
+     r"Figma Desktop \1 on a Windows workstation"),
+    # <drive>:\...\repo\figma\plugin|verify\manifest.json -> repository-relative path
+    (re.compile(r"(?:[A-Za-z]:)?[^\s,;()]*?repo[\\/]+figma[\\/]+(plugin|verify)[\\/]+manifest\.json", re.I),
+     r"figma/\1/manifest.json in the repository"),
+    # (outside repo, tools\_tmp\<helper>) -> neutral description
+    (re.compile(r"\(outside repo, tools[\\/]+_tmp[\\/]+[^)]*\)"), "(outside the repository)"),
+    (re.compile(r"tools[\\/]+_tmp[\\/]+[^\s),;]+"), "a temporary helper outside the repository"),
+    # Operator role and unrelated operator-side ticket references are not public facts.
+    (re.compile(r"\bby lead\b"), "by the delivery operator"),
+    (re.compile(r"\bthe earlier #\d+ document\b"), "other work documents"),
+    # Any other drive-letter or UNC path that slipped through becomes a neutral description.
+    (re.compile(r"(?<![A-Za-z])[A-Za-z]:[\\/][^\s,;()]*"), "a workstation-local path"),
+    (re.compile(r"\\\\[^\s,;()]+"), "a workstation-local network path"),
+]
+
+# Defect scan for the public copy. These are deliberately generic so a future re-ingest cannot
+# silently publish workstation paths or operator-side identifiers again.
+NOTES_LEAK_PATTERNS = [
+    ("a Windows drive path", re.compile(r"(?<![A-Za-z])[A-Za-z]:[\\/]")),
+    ("a UNC path", re.compile(r"\\\\[^\s]")),
+    ("an internal workspace/temp path", re.compile(r"tools[\\/]+_tmp|\bdelivery[\\/]+work[\\/]", re.I)),
+    ("a user account path", re.compile(r"\bUsers[\\/]+[^\\/\s]+", re.I)),
+    ("an operator role", re.compile(r"\bby (?:the )?lead\b", re.I)),
+    ("another ticket reference", re.compile(r"#\d{3,}\b")),
+]
+
+
+def sanitize_notes(text):
+    """Return the neutral public version of decoded operator notes (input is not modified)."""
+    out = text.replace("\r\n", "\n").replace("\r", "\n")
+    for pattern, replacement in NOTES_SANITIZE_RULES:
+        out = pattern.sub(replacement, out)
+    return out
+
+
+def notes_leaks(text):
+    """Names of sensitive patterns still present in a public notes copy."""
+    return [label for label, pattern in NOTES_LEAK_PATTERNS if pattern.search(text)]
+
+
 def validate_handoff(src_dir, check_notes=True):
     """Validate figma-real/ before ingest. Returns (errors, info, report_obj)."""
     errs = []
@@ -372,9 +418,15 @@ def validate_handoff(src_dir, check_notes=True):
         if text is None:
             errs.append("notes.txt is not decodable text")
         else:
+            published = sanitize_notes(text)
+            published_bytes = published.encode("utf-8")
+            leaks = notes_leaks(published)
+            if leaks:
+                errs.append("notes.txt cannot be sanitized for publication; still contains: %s" % ", ".join(leaks))
             info["notes"] = {"file": NOTES_STORED, "source_name": NOTES_NAME,
-                             "sha256": sha256_bytes(text.encode("utf-8")), "bytes": len(text.encode("utf-8")),
-                             "source_sha256": sha256_bytes(raw)}
+                             "sha256": sha256_bytes(published_bytes), "bytes": len(published_bytes),
+                             "source_bytes": len(raw), "source_sha256": sha256_bytes(raw),
+                             "sanitized": not leaks}
 
     info["page"] = PAGE_NAME
     info["summary"] = {"componentSets": 32, "components": 64, "variantProperty": "Style", "variantValues": ["Line", "Fill"]}
@@ -396,7 +448,7 @@ def build_manifest(info):
         fig["container_entries"] = info["fig"]["container_entries"]
     manifest = {
         "schema": EVIDENCE_SCHEMA,
-        "origin": "Produced by the delivery lead in Figma Desktop with the local plugins in figma/plugin and figma/verify; copied here byte-for-byte by tools/figma_evidence.py.",
+        "origin": "Produced by the delivery operator in Figma Desktop with the local plugins in figma/plugin and figma/verify. Binary originals (.fig, verifier report, screenshots) are copied here byte-for-byte by tools/figma_evidence.py; run-notes.txt is an LF-normalized, sanitized public copy of the operator notes.",
         "page": PAGE_NAME,
         "summary": info["summary"],
         "fig": fig,
@@ -406,6 +458,7 @@ def build_manifest(info):
     }
     if "notes" in info:
         manifest["notes_file"] = NOTES_STORED
+        manifest["notes"] = info["notes"]
     return manifest
 
 
@@ -433,8 +486,9 @@ def cmd_ingest(args):
         with open(os.path.join(src, NOTES_NAME), "rb") as fh:
             raw = fh.read()
         text = decode_notes(raw)
+        published = sanitize_notes(text)
         with open(os.path.join(EVIDENCE_DIR, NOTES_STORED), "w", encoding="utf-8", newline="\n") as fh:
-            fh.write(text)
+            fh.write(published)
     manifest = build_manifest(info)
     with open(EVIDENCE_JSON, "w", encoding="utf-8", newline="\n") as fh:
         json.dump(manifest, fh, ensure_ascii=False, indent=2)
@@ -452,7 +506,8 @@ def cmd_ingest(args):
     print("  report generatedAt: %s" % manifest["report"].get("generatedAt"))
     print("  report sha256: %s" % manifest["report"]["sha256"])
     if manifest.get("notes_file"):
-        print("  notes: %s" % manifest["notes_file"])
+        n = manifest.get("notes") or {}
+        print("  notes (sanitized public copy): %s, %d bytes, sha256 %s" % (manifest["notes_file"], n.get("bytes", 0), n.get("sha256", "")))
     print("wrote evidence/figma/evidence.json")
     return 0
 
@@ -558,9 +613,30 @@ def cmd_check(args):
                 errs.append("optional %s: dimensions differ from manifest" % s.get("file"))
             if not e:
                 print("  ok    optional screenshot %-14s %s: %dx%d, sha256 matches" % (s.get("role"), s.get("file"), pi["width"], pi["height"]))
-    if manifest.get("notes_file"):
-        if not os.path.isfile(os.path.join(EVIDENCE_DIR, manifest["notes_file"])):
-            errs.append("notes file missing")
+    # Public run notes: hash/byte match plus a leak scan of the sanitized copy.
+    notes = manifest.get("notes") or {}
+    if manifest.get("notes_file") or notes:
+        if not isinstance(notes, dict) or not notes:
+            errs.append("notes manifest entry missing; run tools/figma_evidence.py ingest again to record the sanitized public copy hash")
+        else:
+            if notes.get("file") != manifest.get("notes_file", NOTES_STORED):
+                errs.append("notes file name %r does not match notes_file %r" % (notes.get("file"), manifest.get("notes_file")))
+            ndata = check_file(notes, "notes")
+            if ndata is not None:
+                notes_errs = []
+                try:
+                    ntext = ndata.decode("utf-8")
+                except UnicodeDecodeError as e:
+                    notes_errs.append("notes is not UTF-8: %s" % e)
+                    ntext = None
+                if ntext is not None:
+                    for leak in notes_leaks(ntext):
+                        notes_errs.append("public run notes contain %s" % leak)
+                    if notes.get("sanitized") is not True:
+                        notes_errs.append("notes manifest does not mark the public copy sanitized")
+                    if not notes_errs:
+                        print("  ok    notes %s: %d bytes, sha256 matches, sanitized public copy (no local paths or operator ids)" % (notes["file"], len(ndata)))
+                errs.extend("notes: " + x for x in notes_errs)
 
     result = {
         "status": "PASS" if not errs else "FAIL",
@@ -574,6 +650,7 @@ def cmd_check(args):
         "report_generated_at": rep.get("generatedAt"),
         "report_sha256": rep.get("sha256"),
         "screenshots": manifest.get("screenshots"),
+        "notes": manifest.get("notes"),
         "errors": errs,
     }
     if args.json:

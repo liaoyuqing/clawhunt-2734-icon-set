@@ -49,5 +49,14 @@
       "height": 1440
     }
   ],
+  "notes": {
+    "file": "run-notes.txt",
+    "source_name": "notes.txt",
+    "sha256": "4fd87df305fd37235971247adb0624b784dcb0e66482ab7001591c101fa43ced",
+    "bytes": 1975,
+    "source_bytes": 2074,
+    "source_sha256": "e7c674175040cb11cbf671115f112a4c2a7ed37c164721a615efe7e0a7612bed",
+    "sanitized": true
+  },
   "errors": []
 }

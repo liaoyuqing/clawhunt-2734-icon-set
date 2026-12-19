@@ -1,6 +1,6 @@
 {
   "schema": "clawhunt-figma-evidence/1",
-  "origin": "Produced by the delivery lead in Figma Desktop with the local plugins in figma/plugin and figma/verify; copied here byte-for-byte by tools/figma_evidence.py.",
+  "origin": "Produced by the delivery operator in Figma Desktop with the local plugins in figma/plugin and figma/verify. Binary originals (.fig, verifier report, screenshots) are copied here byte-for-byte by tools/figma_evidence.py; run-notes.txt is an LF-normalized, sanitized public copy of the operator notes.",
   "page": "图标组件",
   "summary": {
     "componentSets": 32,
@@ -58,5 +58,14 @@
     }
   ],
   "optional_screenshots": [],
-  "notes_file": "run-notes.txt"
+  "notes_file": "run-notes.txt",
+  "notes": {
+    "file": "run-notes.txt",
+    "source_name": "notes.txt",
+    "sha256": "4fd87df305fd37235971247adb0624b784dcb0e66482ab7001591c101fa43ced",
+    "bytes": 1975,
+    "source_bytes": 2074,
+    "source_sha256": "e7c674175040cb11cbf671115f112a4c2a7ed37c164721a615efe7e0a7612bed",
+    "sanitized": true
+  }
 }
